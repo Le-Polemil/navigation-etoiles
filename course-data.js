@@ -33,7 +33,7 @@ window.COURSE = {
       ],
       "before": [
         {
-          "text": "**Stellarium** installé (gratuit, stellarium.org)"
+          "text": "[**Stellarium**](https://stellarium.org) installé (logiciel gratuit)"
         },
         {
           "text": "Une nuit claire, loin des lumières si possible"

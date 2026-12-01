@@ -21,7 +21,8 @@
     x: "M18 6L6 18M6 6l12 12",
     bulb: "M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7l-.7.7M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0-1 3a2 2 0 0 1-4 0a3.5 3.5 0 0 0-1-3m.7 1h4.6",
     alert: "M12 9v4m-1.637-9.409L2.257 17.125a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87L13.637 3.59a1.914 1.914 0 0 0-3.274 0zM12 16h.01",
-    chat: "M8 9h8m-8 4h6m4-9a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"
+    chat: "M8 9h8m-8 4h6m4-9a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z",
+    copy: "M7 9.667A2.667 2.667 0 0 1 9.667 7h8.666A2.667 2.667 0 0 1 21 9.667v8.666A2.667 2.667 0 0 1 18.333 21H9.667A2.667 2.667 0 0 1 7 18.333z M4.012 16.737A2 2 0 0 1 3 15V5c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1"
   };
   var STATUS = {
     acquired: { icon: UI.check, cls: "st-acquired", word: "acquise" },
@@ -46,7 +47,7 @@
     return esc(s)
       .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
       .replace(/\*([^*]+)\*/g, "<i>$1</i>")
-      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, t, u) { return '<a href="' + esc(safeUrl(u)) + '">' + t + "</a>"; });
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, t, u) { u = safeUrl(u); return '<a href="' + esc(u) + '"' + (/^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : "") + ">" + t + "</a>"; });
   }
   function md(src) {
     return String(src || "").split(/\n\s*\n/).map(function (para) {
@@ -368,6 +369,20 @@
       db.collection("questions").add({ lesson: lesson, q: q, answer: answer, at: new Date().toISOString() }).catch(function () { /* not kept: the teacher still sees nothing broken */ });
     });
   }
+  /* A missing lesson or test: the command to run, with a copy button (works in file://, on a web host and on claude.ai). */
+  function missingCmd(text, cmd) {
+    return '<div class="missing"><p>' + esc(text) + '</p><div class="cmd"><code class="code" data-cmd>' + esc(cmd) +
+      '</code><button type="button" class="btn" data-copy-cmd>' + ico(UI.copy) + "Copier la commande</button></div></div>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-copy-cmd]");
+    if (!b) return;
+    var code = b.parentNode.querySelector("[data-cmd]");
+    var done = function () { b.lastChild.textContent = "Copié"; };
+    var select = function () { var r = document.createRange(); r.selectNodeContents(code); var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r); b.lastChild.textContent = "Sélectionné : ⌘C / Ctrl+C"; };
+    if (navigator.clipboard) navigator.clipboard.writeText(code.textContent).then(done, select);
+    else select();
+  });
   function renderLesson(app) {
     var id = route().arg;
     var i = byId(id); if (i < 0) i = resumeIndex(); if (i < 0) { app.innerHTML = '<div class="wrap"><p class="missing">Aucune leçon dans ce cours.</p></div>'; return; }
@@ -381,7 +396,7 @@
       if (window.LESSON && window.LESSON.id === l.id) fillLesson(window.LESSON);
       else document.getElementById("blocks").innerHTML = '<p class="missing">Le fichier de cette leçon ne correspond pas (id attendu : ' + esc(l.id) + ").</p>";
     };
-    s.onerror = function () { document.getElementById("blocks").innerHTML = '<p class="missing">Cette leçon n\'est pas encore écrite. Lancez /learn:teach pour la recevoir.</p>'; };
+    s.onerror = function () { document.getElementById("blocks").innerHTML = missingCmd("Cette leçon n'est pas encore écrite. Lancez cette commande dans Claude Code, depuis le dossier du cours, pour la recevoir :", "/learn:teach " + l.id); };
     document.body.appendChild(s);
   }
 
@@ -437,7 +452,7 @@
       if (window.TEST && window.TEST.id === id) fillTest(window.TEST);
       else document.getElementById("titems").innerHTML = '<p class="missing">Le fichier de ce test ne correspond pas (id attendu : ' + esc(id) + ").</p>";
     };
-    s.onerror = function () { document.getElementById("titems").innerHTML = '<p class="missing">Ce test n\'existe pas encore. Lancez /learn:test-me pour en créer un.</p>'; };
+    s.onerror = function () { document.getElementById("titems").innerHTML = missingCmd("Ce test n'existe pas encore. Lancez cette commande dans Claude Code, depuis le dossier du cours, pour en créer un :", "/learn:test-me"); };
     document.body.appendChild(s);
   }
   function fillTest(T) {

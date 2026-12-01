@@ -486,7 +486,7 @@ window.COURSE = {
   ],
   "tests": [
     {
-      "id": "1-placement-20261201",
+      "id": "1-placement-20261201-2",
       "title": "Où en es-tu sur « Le ciel à l'œil nu » ?",
       "scope": "1",
       "mode": "placement",

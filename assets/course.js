@@ -801,9 +801,11 @@
   function fillTest(T, meta, unit) {
     var items = T.items || [], n = items.length, root = document.getElementById("tp");
     var key = "learn-test-" + T.id, A = [], CF = [], submitted = false, at = "", CUR = -1, REVIEW = false, SEL = {};
+    /* Answers saved for another version of this test (items changed since) are dropped, not misread. */
+    var SIG = (function () { var x = JSON.stringify(items.map(function (it) { return [it.type, it.question || it.task || ""]; })), h = 5381; for (var k = 0; k < x.length; k++) h = (h * 33 + x.charCodeAt(k)) | 0; return String(h); })();
     try {
       var saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && Array.isArray(saved.a)) { A = saved.a; CF = saved.c || []; submitted = !!saved.done; at = saved.at || ""; CUR = typeof saved.cur === "number" ? saved.cur : -1; }
+      if (saved && Array.isArray(saved.a) && saved.sig === SIG) { A = saved.a; CF = saved.c || []; submitted = !!saved.done; at = saved.at || ""; CUR = typeof saved.cur === "number" ? saved.cur : -1; }
     } catch (e) { /* storage unavailable */ }
     /* Shuffled once per page load: the learner cannot learn the positions by heart. */
     var PERM = items.map(function (it) {
@@ -825,7 +827,7 @@
     }
     function save() {
       at = new Date().toISOString();
-      try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR })); } catch (e) { /* storage unavailable */ }
+      try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR, sig: SIG })); } catch (e) { /* storage unavailable */ }
       if (ref) { clearTimeout(timer); timer = setTimeout(push, 700); }
     }
     var lessonTitle = {};
@@ -1229,9 +1231,9 @@
       return Promise.all([limits, remote]).then(function (r) {
         CAP.images = r[0] && r[0].images ? r[0].images : null;
         var d = r[1] && r[1].exists ? r[1].data() : null;
-        if (d && Array.isArray(d.a) && String(d.at || "") > at) {
+        if (d && Array.isArray(d.a) && d.a.length === n && String(d.at || "") > at) {
           A = JSON.parse(JSON.stringify(d.a)); CF = Array.isArray(d.c) ? d.c.slice() : []; submitted = !!d.done; at = d.at || "";
-          try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR })); } catch (e) { /* storage unavailable */ }
+          try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR, sig: SIG })); } catch (e) { /* storage unavailable */ }
         } else if (ref && at && (!d || String(d.at || "") < at)) push();
         if (ref || CAP.assets) draw();
       });

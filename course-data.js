@@ -483,5 +483,14 @@ window.COURSE = {
         }
       ]
     }
+  ],
+  "tests": [
+    {
+      "id": "1-placement-20261201",
+      "title": "Où en es-tu sur « Le ciel à l'œil nu » ?",
+      "scope": "1",
+      "mode": "placement",
+      "status": "open"
+    }
   ]
 };

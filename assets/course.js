@@ -228,7 +228,7 @@
       '<h1 class="display">' + esc(u.title) + "</h1>" + (u.why ? "<p>" + esc(u.why) + "</p>" : "") +
       '<div class="chips"><span>' + ico(UI.book) + plural(s.total, "leçon", "leçons") + "</span>" + (u.quiz ? "<span>" + ico(UI.quiz) + "1 quiz</span>" : "") +
       "<span>" + ico(UI.check) + s.acq + " / " + s.total + " acquises</span><span>" + ico(UI.award) + "Badge à la fin</span></div>" +
-      (next ? '<a class="btn" href="' + lessonHref(next.id) + '">' + (s.acq ? "Continuer : " : "Commencer : ") + esc(next.id) + ico(UI.right) + "</a>" : "") +
+      (next ? '<a class="btn" href="' + lessonHref(next.id) + '">' + (s.acq ? "Continuer : " : "Commencer : ") + esc(next.id) + " · " + esc(next.title) + ico(UI.right) + "</a>" : "") +
       "</div>" + badge(u, true) + "</div></div>" +
       '<div class="wrap"><div class="split"><main>' +
       (goals ? '<section class="block"><h2 class="section">À la fin de l\'unité, vous saurez</h2><div class="tiles">' + goals + "</div></section>" : "") +
@@ -296,8 +296,8 @@
       '<div class="dots" aria-label="Leçon ' + (pos + 1) + " sur " + siblings.length + ' du chapitre">' + dots + "<span>" + esc(ch.n) + " " + esc(ch.title) + " · " + (pos + 1) + " / " + siblings.length + "</span></div></div>" +
       '<h1 class="display" style="font-size:clamp(32px,4.4vw,44px);line-height:1.05">' + esc(l.title) + '</h1><div id="lead"></div></header>' +
       '<div id="blocks" class="block" style="gap:36px"></div>' +
-      '<div class="pager">' + (i > 0 ? '<a class="btn ghost" href="' + lessonHref(ORDER[i - 1].lesson.id) + '">' + ico(UI.left) + esc(ORDER[i - 1].lesson.id) + "</a>" : "<span></span>") +
-      (i < ORDER.length - 1 ? '<a class="btn" href="' + lessonHref(ORDER[i + 1].lesson.id) + '">Leçon suivante · ' + esc(ORDER[i + 1].lesson.id) + ico(UI.right) + "</a>" : "") +
+      '<div class="pager">' + (i > 0 ? '<a class="btn ghost" href="' + lessonHref(ORDER[i - 1].lesson.id) + '">' + ico(UI.left) + esc(ORDER[i - 1].lesson.id) + " · " + esc(ORDER[i - 1].lesson.title) + "</a>" : "<span></span>") +
+      (i < ORDER.length - 1 ? '<a class="btn" href="' + lessonHref(ORDER[i + 1].lesson.id) + '">Leçon suivante · ' + esc(ORDER[i + 1].lesson.id) + " " + esc(ORDER[i + 1].lesson.title) + ico(UI.right) + "</a>" : "") +
       "</div></div></div>";
   }
   function fillLesson(L) {

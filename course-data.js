@@ -47,7 +47,7 @@ window.COURSE = {
             {
               "id": "1.1.1",
               "title": "Horizon, zénith, méridien : le ciel qui tourne",
-              "status": "todo"
+              "status": "covered"
             },
             {
               "id": "1.1.2",
@@ -492,5 +492,6 @@ window.COURSE = {
       "mode": "placement",
       "status": "open"
     }
-  ]
+  ],
+  "current": "1.1.1"
 };

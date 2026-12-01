@@ -47,7 +47,7 @@ window.COURSE = {
             {
               "id": "1.1.1",
               "title": "Horizon, zénith, méridien : le ciel qui tourne",
-              "status": "covered"
+              "status": "todo"
             },
             {
               "id": "1.1.2",
@@ -490,7 +490,9 @@ window.COURSE = {
       "title": "Où en es-tu sur « Le ciel à l'œil nu » ?",
       "scope": "1",
       "mode": "placement",
-      "status": "open"
+      "status": "done",
+      "date": "2026-12-01",
+      "result": "0 acquise, 2 à revoir, 4 à apprendre"
     }
   ],
   "current": "1.1.1"

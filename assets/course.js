@@ -22,7 +22,23 @@
     bulb: "M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7l-.7.7M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0-1 3a2 2 0 0 1-4 0a3.5 3.5 0 0 0-1-3m.7 1h4.6",
     alert: "M12 9v4m-1.637-9.409L2.257 17.125a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87L13.637 3.59a1.914 1.914 0 0 0-3.274 0zM12 16h.01",
     chat: "M8 9h8m-8 4h6m4-9a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z",
-    copy: "M7 9.667A2.667 2.667 0 0 1 9.667 7h8.666A2.667 2.667 0 0 1 21 9.667v8.666A2.667 2.667 0 0 1 18.333 21H9.667A2.667 2.667 0 0 1 7 18.333z M4.012 16.737A2 2 0 0 1 3 15V5c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1"
+    copy: "M7 9.667A2.667 2.667 0 0 1 9.667 7h8.666A2.667 2.667 0 0 1 21 9.667v8.666A2.667 2.667 0 0 1 18.333 21H9.667A2.667 2.667 0 0 1 7 18.333z M4.012 16.737A2 2 0 0 1 3 15V5c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1",
+    checks: "M3.5 5.5L5 7l2.5-2.5m-4 7L5 13l2.5-2.5m-4 7L5 19l2.5-2.5M11 6h9m-9 6h9m-9 6h9",
+    pen: "M4 20h4L18.5 9.5a2.828 2.828 0 1 0-4-4L4 16zm9.5-13.5l4 4",
+    hash: "M5 9h14M5 15h14M11 4L7 20M17 4l-4 16",
+    slider: "M12 6a2 2 0 1 0 4 0a2 2 0 1 0-4 0M4 6h8m4 0h4M6 12a2 2 0 1 0 4 0a2 2 0 1 0-4 0m-2 0h2m4 0h10m-5 6a2 2 0 1 0 4 0a2 2 0 1 0-4 0M4 18h11m4 0h1",
+    angle: "M21 19H3l9-15m8.615 11.171h.015m-1.115-3.4h.015m-1.815-3.1h.015m-2.315-2.7h.015",
+    axis: "m4 16l6-7l5 5l5-6 M14 14a1 1 0 1 0 2 0a1 1 0 1 0-2 0M9 9a1 1 0 1 0 2 0a1 1 0 1 0-2 0m-6 7a1 1 0 1 0 2 0a1 1 0 1 0-2 0m16-8a1 1 0 1 0 2 0a1 1 0 1 0-2 0",
+    list: "M11 6h9m-9 6h9m-8 6h8M4 16a2 2 0 1 1 4 0c0 .591-.5 1-1 1.5L4 20h4M6 10V4L4 6",
+    link: "m9 15l6-6m-4-3l.463-.536a5 5 0 0 1 7.071 7.072L18 13m-5 5l-.397.534a5.07 5.07 0 0 1-7.127 0a4.97 4.97 0 0 1 0-7.071L6 11",
+    grid: "M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 3a3 3 0 1 0 6 0a3 3 0 1 0-6 0",
+    pin: "M7.904 17.563a1.2 1.2 0 0 0 2.228.308l2.09-3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047-1.047a1.067 1.067 0 0 0 0-1.509l-4.907-4.907l3.113-2.09a1.2 1.2 0 0 0-.309-2.228L4 4z",
+    bug: "M9 9V8a3 3 0 0 1 6 0v1M8 9h8a6 6 0 0 1 1 3v3a5 5 0 0 1-10 0v-3a6 6 0 0 1 1-3m-5 4h4m10 0h4m-9 7v-6m-8 5l3.35-2M20 19l-3.35-2M4 7l3.75 2.4M20 7l-3.75 2.4",
+    sky: "M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992zm5 1a2 2 0 0 0 2 2a2 2 0 0 0-2 2a2 2 0 0 0-2-2a2 2 0 0 0 2-2m2 7h2m-1-1v2",
+    hand: "M8 13V4.5a1.5 1.5 0 0 1 3 0V12m0-.5v-2a1.5 1.5 0 1 1 3 0V12m0-1.5a1.5 1.5 0 0 1 3 0V12 M17 11.5a1.5 1.5 0 0 1 3 0V16a6 6 0 0 1-6 6h-2h.208a6 6 0 0 1-5.012-2.7L7 19q-.468-.718-3.286-5.728a1.5 1.5 0 0 1 .536-2.022a1.87 1.87 0 0 1 2.28.28L8 13",
+    up: "m6 15l6-6l6 6",
+    down: "m6 9l6 6l6-6",
+    clock: "M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0 M12 7v5l3 3"
   };
   var STATUS = {
     acquired: { icon: UI.check, cls: "st-acquired", word: "acquise" },
@@ -276,13 +292,17 @@
         nodes.join('<span class="arrow">' + ico(UI.right) + "</span>") + "</div>" +
         (b.caption ? '<p style="margin-top:14px;color:var(--ink-2)">' + inline(b.caption) + "</p>" : "") + "</div>";
     },
+    sky: function (b) {
+      return '<figure class="panel sky-fig">' + skyHolder(b.view || {}, {}) + (b.caption ? "<figcaption>" + inline(b.caption) + "</figcaption>" : "") +
+        '<span class="credit">Positions calculées d\'après le catalogue d3-celestial (BSD)</span></figure>';
+    },
     quiz: function (b, i) {
       return '<div class="panel quiz" data-quiz="' + i + '"><span class="eyebrow">Vérifiez</span><h2>' + esc(b.question) + '</h2><div class="opts">' +
-        (b.options || []).map(function (o, k) { return '<button type="button" class="opt" data-k="' + k + '">' + esc(o) + "</button>"; }).join("") +
+        shuffled((b.options || []).length, false).map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + esc(b.options[k]) + "</button>"; }).join("") +
         '</div><p class="fb" aria-live="polite"></p></div>';
     }
   };
-  var TITLES = { steps: "Les gestes", compare: "Bien ou pas", figure: "En image", flow: "En un schéma" };
+  var TITLES = { steps: "Les gestes", compare: "Bien ou pas", figure: "En image", flow: "En un schéma", sky: "Dans le ciel" };
 
   function renderLessonShell(i) {
     var o = ORDER[i], u = o.unit, ch = o.chapter, l = o.lesson;
@@ -393,187 +413,763 @@
     var s = document.createElement("script");
     s.src = "lessons/" + encodeURIComponent(l.id) + ".js";
     s.onload = function () {
-      if (window.LESSON && window.LESSON.id === l.id) fillLesson(window.LESSON);
+      if (window.LESSON && window.LESSON.id === l.id) { var LL = window.LESSON; if (needsSky(LL.blocks)) loadSky(function () { fillLesson(LL); }); else fillLesson(LL); }
       else document.getElementById("blocks").innerHTML = '<p class="missing">Le fichier de cette leçon ne correspond pas (id attendu : ' + esc(l.id) + ").</p>";
     };
     s.onerror = function () { document.getElementById("blocks").innerHTML = missingCmd("Cette leçon n'est pas encore écrite. Lancez cette commande dans Claude Code, depuis le dossier du cours, pour la recevoir :", "/learn:teach " + l.id); };
     document.body.appendChild(s);
   }
 
-  /* ---- Test page ---- */
+  /* ---- Sky views: computed from the star catalogue (assets/sky-data.js), never drawn by hand ---- */
+  var SKY = null, SKYW = 1000, SKYH = 640, RAD = Math.PI / 180, SKYV = {}, SKYN = 0;
+  var CARD = { N: 0, NNE: 22.5, NE: 45, ENE: 67.5, E: 90, ESE: 112.5, SE: 135, SSE: 157.5, S: 180, SSO: 202.5, SO: 225, OSO: 247.5, O: 270, ONO: 292.5, NO: 315, NNO: 337.5,
+    SSW: 202.5, SW: 225, WSW: 247.5, W: 270, WNW: 292.5, NW: 315, NNW: 337.5 };
+  var CARD8 = ["N", "NE", "E", "SE", "S", "SO", "O", "NO"];
+  function cardinal(az) { return CARD8[Math.round((((az % 360) + 360) % 360) / 45) % 8]; }
+  function needsSky(list) { return (list || []).some(function (x) { return x && (x.type === "sky" || x.view); }); }
+  function loadSky(cb) {
+    if (SKY || loadSky.failed) return cb();
+    if (window.SKY_DATA) { buildSky(); return cb(); }
+    var s = document.createElement("script");
+    s.src = "assets/sky-data.js";
+    s.onload = function () { if (window.SKY_DATA) buildSky(); cb(); };
+    s.onerror = function () { loadSky.failed = true; cb(); };
+    document.body.appendChild(s);
+  }
+  function buildSky() {
+    var D = window.SKY_DATA, st = [], by = {};
+    for (var k = 0; k + 3 < D.stars.length; k += 4) {
+      var nm = D.names[D.stars[k]] || null;
+      var o = { hip: D.stars[k], ra: D.stars[k + 1], dec: D.stars[k + 2], mag: D.stars[k + 3], name: nm ? nm[0] : "", label: nm ? nm[1] || nm[0] : "" };
+      st.push(o);
+      by["hip " + o.hip] = o;
+      if (o.name) by[o.name.toLowerCase()] = o;
+    }
+    SKY = { stars: st, by: by, lines: D.lines || {} };
+  }
+  function skyStar(n) { return SKY ? SKY.by[String(n == null ? "" : n).toLowerCase()] : null; }
+  function starKey(s) { return s.name || "HIP " + s.hip; }
+  function lookAz(v) {
+    if (typeof v === "number") return ((v % 360) + 360) % 360;
+    var c = CARD[String(v || "S").toUpperCase()];
+    return c == null ? 180 : c;
+  }
+  function skyFrame(v, shift) {
+    var t = Date.parse(v.time);
+    if (isNaN(t)) t = Date.now();
+    var jd = (t + (shift || 0) * 3600000) / 86400000 + 2440587.5;
+    var L = ((280.46061837 + 360.98564736629 * (jd - 2451545) + (+v.lon || 0)) % 360 + 360) % 360;
+    var lat = (+v.lat || 0) * RAD, az0 = lookAz(v.look), alt0 = v.alt == null ? 30 : +v.alt;
+    if (Math.abs(alt0) < 1) alt0 = 1;
+    alt0 = Math.max(-10, Math.min(90, alt0));
+    var fov = Math.max(20, Math.min(220, +v.fov || 100)), scale = (SKYW / 2) / (2 * Math.tan(fov / 4 * RAD));
+    var sA = Math.sin(alt0 * RAD), cA = Math.cos(alt0 * RAD);
+    function altaz(ra, dec) {
+      var ha = (L - ra) * RAD, d = dec * RAD;
+      var alt = Math.asin(Math.max(-1, Math.min(1, Math.sin(d) * Math.sin(lat) + Math.cos(d) * Math.cos(lat) * Math.cos(ha))));
+      var az = Math.atan2(-Math.sin(ha) * Math.cos(d), Math.sin(d) * Math.cos(lat) - Math.cos(d) * Math.sin(lat) * Math.cos(ha));
+      return [(az / RAD + 360) % 360, alt / RAD];
+    }
+    function proj(az, alt) {
+      var a = alt * RAD, dz = (az - az0) * RAD;
+      var c = sA * Math.sin(a) + cA * Math.cos(a) * Math.cos(dz);
+      if (c < -0.95) return null;
+      var k = 2 / (1 + c);
+      return [SKYW / 2 + k * Math.cos(a) * Math.sin(dz) * scale, SKYH / 2 - k * (cA * Math.sin(a) - sA * Math.cos(a) * Math.cos(dz)) * scale];
+    }
+    function inv(X, Y) {
+      var x = (X - SKYW / 2) / scale, y = (SKYH / 2 - Y) / scale, r = Math.sqrt(x * x + y * y);
+      if (r < 1e-9) return [az0, alt0];
+      var c = 2 * Math.atan(r / 2), sn = Math.sin(c), cs = Math.cos(c);
+      var alt = Math.asin(Math.max(-1, Math.min(1, cs * sA + y * sn * cA / r)));
+      var dz = Math.atan2(x * sn, r * cA * cs - y * sA * sn);
+      return [((az0 + dz / RAD) % 360 + 360) % 360, alt / RAD];
+    }
+    return { altaz: altaz, proj: proj, inv: inv, L: L, az0: az0 };
+  }
+  function circ3(p, q, r) {
+    if (!p || !q || !r) return null;
+    var d = 2 * (p[0] * (q[1] - r[1]) + q[0] * (r[1] - p[1]) + r[0] * (p[1] - q[1]));
+    if (Math.abs(d) < 1e-6) return { line: [p, r] };
+    var a = p[0] * p[0] + p[1] * p[1], b = q[0] * q[0] + q[1] * q[1], c = r[0] * r[0] + r[1] * r[1];
+    var x = (a * (q[1] - r[1]) + b * (r[1] - p[1]) + c * (p[1] - q[1])) / d;
+    var y = (a * (r[0] - q[0]) + b * (p[0] - r[0]) + c * (q[0] - p[0])) / d;
+    return { x: x, y: y, r: Math.sqrt((p[0] - x) * (p[0] - x) + (p[1] - y) * (p[1] - y)) };
+  }
+  function ringPath(o) {
+    if (!o) return "";
+    if (o.line || o.r > 2e6) {
+      var p = o.line ? o.line[0] : [0, 0], q = o.line ? o.line[1] : [1, 0];
+      var dx = q[0] - p[0], dy = q[1] - p[1], n = Math.sqrt(dx * dx + dy * dy) || 1;
+      dx /= n; dy /= n;
+      return "M" + (p[0] - dx * 1e4).toFixed(1) + " " + (p[1] - dy * 1e4).toFixed(1) + "L" + (p[0] + dx * 1e4).toFixed(1) + " " + (p[1] + dy * 1e4).toFixed(1);
+    }
+    return "M" + (o.x - o.r).toFixed(1) + " " + o.y.toFixed(1) + "a" + o.r.toFixed(1) + " " + o.r.toFixed(1) + " 0 1 0 " + (2 * o.r).toFixed(1) + " 0a" +
+      o.r.toFixed(1) + " " + o.r.toFixed(1) + " 0 1 0 " + (-2 * o.r).toFixed(1) + " 0Z";
+  }
+  function inFrame(p, m) { m = m || 0; return p && p[0] >= -m && p[0] <= SKYW + m && p[1] >= -m && p[1] <= SKYH + m; }
+  function f1(x) { return x.toFixed(1); }
+  function skyLabel(p, t, cls) { return '<text class="' + (cls || "lab") + '" x="' + f1(p[0] + 14) + '" y="' + f1(p[1] + 6) + '">' + esc(t) + "</text>"; }
+  /* o: {shift, pick: star key, pickAz, right: [names], rightAz, tol, reveal} */
+  function skySvg(v, o) {
+    o = o || {};
+    if (!SKY) return '<p class="missing">La vue du ciel n\'a pas pu se charger (assets/sky-data.js manquant).</p>';
+    var F = skyFrame(v, o.shift), g = v.guides || [], parts = [], top = [];
+    var lim = v.mag == null ? 4.5 : +v.mag;
+    function star(n) { var s = skyStar(n); if (!s) return null; var h = F.altaz(s.ra, s.dec); return h[1] > -1 ? F.proj(h[0], h[1]) : null; }
+    if (g.indexOf("altitude") >= 0) {
+      for (var h = 15; h < 90; h += 15) {
+        parts.push('<path class="guide" d="' + ringPath(circ3(F.proj(F.az0 - 60, h), F.proj(F.az0, h), F.proj(F.az0 + 60, h))) + '"></path>');
+        var lp = F.proj(F.az0, h);
+        if (inFrame(lp)) parts.push('<text class="glab" x="' + f1(lp[0] + 6) + '" y="' + f1(lp[1] - 4) + '">' + h + "°</text>");
+      }
+    }
+    if (g.indexOf("meridian") >= 0) parts.push('<path class="guide strong" d="' + ringPath(circ3(F.proj(0, 20), F.proj(0, 90), F.proj(180, 20))) + '"></path>');
+    if (g.indexOf("equator") >= 0) {
+      var e = [F.L - 90, F.L, F.L + 90].map(function (ra) { var x = F.altaz(ra, 0); return F.proj(x[0], x[1]); });
+      parts.push('<path class="guide warm" d="' + ringPath(circ3(e[0], e[1], e[2])) + '"></path>');
+    }
+    if (v.lines) {
+      Object.keys(SKY.lines).forEach(function (c) {
+        if (Array.isArray(v.lines) && v.lines.indexOf(c) < 0) return;
+        SKY.lines[c].forEach(function (seg) {
+          var pts = seg.map(function (p) { var x = F.altaz(p[0], p[1]); return x[1] > -2 ? F.proj(x[0], x[1]) : null; });
+          for (var k = 1; k < pts.length; k++) if (pts[k - 1] && pts[k]) parts.push('<path class="cline" d="M' + f1(pts[k - 1][0]) + " " + f1(pts[k - 1][1]) + "L" + f1(pts[k][0]) + " " + f1(pts[k][1]) + '"></path>');
+        });
+      });
+    }
+    (v.trails || []).forEach(function (n) {
+      var s = skyStar(n); if (!s) return;
+      var d = "", pen = false;
+      for (var t = -12; t <= 12; t += 0.25) {
+        var Fx = skyFrame(v, (o.shift || 0) + t), x = Fx.altaz(s.ra, s.dec), p = x[1] > 0 ? F.proj(x[0], x[1]) : null;
+        if (p && inFrame(p, 400)) { d += (pen ? "L" : "M") + f1(p[0]) + " " + f1(p[1]); pen = true; } else pen = false;
+      }
+      if (d) parts.push('<path class="trail" d="' + d + '"></path>');
+    });
+    SKY.stars.forEach(function (s) {
+      if (s.mag > lim) return;
+      var x = F.altaz(s.ra, s.dec);
+      if (x[1] < 0) return;
+      var p = F.proj(x[0], x[1]);
+      if (!inFrame(p, 8)) return;
+      parts.push('<circle class="st" cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + Math.max(1.6, (3.6 - 0.62 * s.mag) * 2.6).toFixed(1) + '"></circle>');
+    });
+    var hz = circ3(F.proj(F.az0 - 90, 0), F.proj(F.az0, 0), F.proj(F.az0 + 90, 0)), nadir = F.proj(F.az0, -90);
+    var inside = hz && !hz.line && nadir && Math.sqrt((nadir[0] - hz.x) * (nadir[0] - hz.x) + (nadir[1] - hz.y) * (nadir[1] - hz.y)) < hz.r;
+    if (hz && !hz.line) parts.push('<path class="ground" fill-rule="evenodd" d="' + (inside ? "" : "M-20 -20H" + (SKYW + 20) + "V" + (SKYH + 20) + "H-20Z ") + ringPath(hz) + '"></path>');
+    parts.push('<path class="horizon" d="' + ringPath(hz) + '"></path>');
+    var ticks = "";
+    for (var k = 0; k < 32; k++) {
+      var az = k * 11.25, big = k % 8 === 0, mid = k % 4 === 0;
+      if (g.indexOf("houses") < 0 && !mid) continue;
+      var a = F.proj(az, 0), b = F.proj(az, big ? 4 : mid ? 2.5 : 1.5);
+      if (inFrame(a) && b) ticks += "M" + f1(a[0]) + " " + f1(a[1]) + "L" + f1(b[0]) + " " + f1(b[1]);
+    }
+    if (ticks) parts.push('<path class="tick" d="' + ticks + '"></path>');
+    if (v.cardinals !== false) CARD8.forEach(function (c, k) {
+      var p = F.proj(k * 45, -4);
+      if (inFrame(p, -10)) parts.push('<text class="card" x="' + f1(p[0]) + '" y="' + f1(p[1] + 10) + '">' + c + "</text>");
+    });
+    if (g.indexOf("zenith") >= 0) {
+      var z = F.proj(0, 90);
+      if (inFrame(z)) top.push('<path class="guide strong" d="M' + f1(z[0] - 10) + " " + f1(z[1]) + "h20M" + f1(z[0]) + " " + f1(z[1] - 10) + 'v20"></path>' + skyLabel(z, "Zénith", "glab"));
+    }
+    (v.pointers || []).forEach(function (pt) {
+      var a = star(pt.from), b = star(pt.to), n = +pt.times || 5;
+      if (a && b) top.push('<path class="pointer" d="M' + f1(a[0]) + " " + f1(a[1]) + "L" + f1(a[0] + (b[0] - a[0]) * n) + " " + f1(a[1] + (b[1] - a[1]) * n) + '"></path>');
+    });
+    (v.marks || []).forEach(function (m) {
+      var p = star(m.star), s = skyStar(m.star);
+      if (p) top.push('<circle class="mark" cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="16"></circle>' + skyLabel(p, m.label || (s && s.label) || m.star));
+    });
+    var named = v.labels === true ? SKY.stars.filter(function (s) { return s.name && s.mag <= 2; }).map(starKey) : (Array.isArray(v.labels) ? v.labels : []);
+    named.forEach(function (n) { var p = star(n), s = skyStar(n); if (inFrame(p)) top.push(skyLabel(p, s.label || n)); });
+    if (o.right && o.reveal) o.right.forEach(function (n) {
+      var p = star(n), s = skyStar(n);
+      if (p) top.push('<circle class="right" cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="20"></circle>' + skyLabel([p[0] + 6, p[1]], s.label || n));
+    });
+    function azMark(az, cls, label) {
+      var a = F.proj(az, 0), b = F.proj(az, 12);
+      if (a && b) top.push('<path class="' + cls + '" d="M' + f1(a[0]) + " " + f1(a[1]) + "L" + f1(b[0]) + " " + f1(b[1]) + '"></path><circle class="' + cls + '" cx="' + f1(a[0]) + '" cy="' + f1(a[1]) + '" r="9"></circle>' +
+        (label ? '<text class="glab" x="' + f1(a[0] + 12) + '" y="' + f1(a[1] - 16) + '">' + esc(label) + "</text>" : ""));
+    }
+    if (o.reveal && o.rightAz != null) {
+      var t1 = F.proj(o.rightAz - (o.tol || 15), 0), t2 = F.proj(o.rightAz + (o.tol || 15), 0);
+      if (t1 && t2) top.push('<path class="rightzone" d="M' + f1(t1[0]) + " " + f1(t1[1]) + "L" + f1(t2[0]) + " " + f1(t2[1]) + '"></path>');
+      azMark(o.rightAz, "right", Math.round(o.rightAz) + "° " + cardinal(o.rightAz));
+    }
+    if (o.pickAz != null) azMark(o.pickAz, "pick", Math.round(o.pickAz) + "° " + cardinal(o.pickAz));
+    if (o.pick) { var pp = star(o.pick); if (pp) top.push('<circle class="pick" cx="' + f1(pp[0]) + '" cy="' + f1(pp[1]) + '" r="15"></circle>'); }
+    var when = new Date(Date.parse(v.time) + (o.shift || 0) * 3600000);
+    var aria = "Ciel calculé vers " + cardinal(F.az0) + ", latitude " + Math.round(+v.lat || 0) + "°" + (isNaN(when) ? "" : ", " + when.toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }));
+    return '<svg class="sky" viewBox="0 0 ' + SKYW + " " + SKYH + '" role="img" aria-label="' + esc(aria) + '">' + parts.join("") + top.join("") + "</svg>";
+  }
+  /* A sky view the page can redraw (clock slider, picks): returns its holder; draw it with drawSky(key). */
+  function skyHolder(v, o, extraCls) {
+    var key = "s" + (++SKYN);
+    SKYV[key] = { v: v, o: o || {} };
+    var clock = +v.clock > 0 ? '<label class="sky-clock"><span>' + ico(UI.clock) + 'Faire tourner le ciel</span><b data-clock-out="' + key + '">maintenant</b>' +
+      '<input type="range" min="0" max="' + (+v.clock) + '" step="0.25" value="' + ((o && o.shift) || 0) + '" data-clock="' + key + '"></label>' : "";
+    return '<div class="sky-wrap' + (extraCls ? " " + extraCls : "") + '"><div class="sky-svg" data-sky="' + key + '">' + skySvg(v, o) + "</div>" + clock + "</div>";
+  }
+  function clockText(h) {
+    if (!h) return "maintenant";
+    var m = Math.round(h * 60);
+    return "+" + Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60 < 10 ? "0" : "") + (m % 60) : "");
+  }
+  document.addEventListener("input", function (e) {
+    var r = e.target;
+    if (!r.hasAttribute || !r.hasAttribute("data-clock")) return;
+    var key = r.getAttribute("data-clock"), S = SKYV[key];
+    if (!S) return;
+    S.o.shift = +r.value;
+    var box = document.querySelector('[data-sky="' + key + '"]'), out = document.querySelector('[data-clock-out="' + key + '"]');
+    if (box) box.innerHTML = skySvg(S.v, S.o);
+    if (out) out.textContent = clockText(+r.value);
+  });
+  /* The star or horizon direction under a click on a sky view, in its own frame. */
+  function skyPickAt(key, e, mode) {
+    var S = SKYV[key], box = document.querySelector('[data-sky="' + key + '"] svg');
+    if (!S || !box || !SKY) return null;
+    var rc = box.getBoundingClientRect(), X = (e.clientX - rc.left) * SKYW / rc.width, Y = (e.clientY - rc.top) * SKYH / rc.height;
+    var F = skyFrame(S.v, S.o.shift);
+    if (mode === "direction") return { az: Math.round(F.inv(X, Y)[0]) % 360 };
+    var best = null, bd = 34, lim = S.v.mag == null ? 4.5 : +S.v.mag;
+    SKY.stars.forEach(function (s) {
+      if (s.mag > lim) return;
+      var x = F.altaz(s.ra, s.dec);
+      if (x[1] < 0) return;
+      var p = F.proj(x[0], x[1]);
+      if (!p) return;
+      var d = Math.sqrt((p[0] - X) * (p[0] - X) + (p[1] - Y) * (p[1] - Y)) - (3.6 - 0.62 * s.mag);
+      if (d < bd) { bd = d; best = s; }
+    });
+    return best ? starKey(best) : null;
+  }
+
+  /* ---- Test page: one question per screen, a confidence on every answer, many kinds of input ---- */
   var VERDICT = {
-    acquired: { text: "Acquise", icon: UI.check, cls: "st-acquired" },
-    proof: { text: "Acquise si la preuve suit", icon: UI.half, cls: "st-current" },
-    review: { text: "À revoir", icon: UI.half, cls: "st-covered" },
-    learn: { text: "À apprendre", icon: UI.circle, cls: "st-todo" }
+    acquired: { text: "Acquise", icon: UI.check, cls: "v-acq" },
+    proof: { text: "Acquise si la preuve suit", icon: UI.half, cls: "v-proof" },
+    review: { text: "À revoir", icon: UI.half, cls: "v-rev" },
+    learn: { text: "À apprendre", icon: UI.circle, cls: "v-learn" }
   };
-  /* Same rule as scripts/test_result.py: keep both in step. */
-  function verdicts(T, A) {
+  var KIND = {
+    choice: ["Une réponse", UI.check], multi: ["Plusieurs réponses", UI.checks], truefalse: ["Vrai ou faux", UI.check], short: ["Réponse courte", UI.pen],
+    cloze: ["Texte à trous", UI.pen], number: ["Nombre", UI.hash], range: ["Estimer", UI.slider], angle: ["Angle", UI.angle], axis: ["Placer sur un axe", UI.axis],
+    order: ["Dans l'ordre", UI.list], match: ["Associer", UI.link], categorize: ["Classer", UI.grid], hotspot: ["Point sur l'image", UI.pin],
+    spot: ["Repère l'erreur", UI.bug], sky: ["Dans le ciel", UI.sky], open: ["À rédiger", UI.pen], practice: ["Épreuve pratique", UI.hand]
+  };
+  var SLIDE = { range: 1, axis: 1, angle: 1 };
+  var AUTO = { choice: 1, multi: 1, truefalse: 1, short: 1, cloze: 1, number: 1, range: 1, angle: 1, axis: 1, order: 1, match: 1, categorize: 1, hotspot: 1, spot: 1, sky: 1 };
+  /* Scoring: same rules as scripts/test_result.py (norm, flatCats, correct, verdicts). Keep them in step. */
+  function norm(s) {
+    return String(s == null ? "" : s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’`]/g, "'")
+      .replace(/\s+/g, " ").trim().replace(/^(le |la |les |l'|un |une |des |the |a |an )/, "").replace(/[.!?;:,]+$/, "").trim();
+  }
+  function flatCats(it) {
+    var out = [];
+    (it.categories || []).forEach(function (c, k) { (c.items || []).forEach(function (x) { out.push(k); }); });
+    return out;
+  }
+  function correct(it, a) {
+    if (a == null || a === -1) return false;
+    function num(x) { return typeof x === "number" && isFinite(x); }
+    function circ(x, y) { var d = Math.abs(((x - y) % 360 + 360) % 360); return Math.min(d, 360 - d); }
+    function seq(x, n) { if (!Array.isArray(x) || x.length !== n) return false; for (var k = 0; k < n; k++) if (x[k] !== k) return false; return true; }
+    var tol = +it.tol || 0, t = it.type;
+    if (t === "choice" || t === "spot") return a === it.answer;
+    if (t === "multi") {
+      var want = (it.answers || []).slice().sort(function (x, y) { return x - y; });
+      if (!Array.isArray(a) || a.length !== want.length) return false;
+      var got = a.slice().sort(function (x, y) { return x - y; });
+      return want.every(function (x, k) { return got[k] === x; });
+    }
+    if (t === "truefalse") return Array.isArray(a) && (it.statements || []).every(function (s, k) { return a[k] === !!s.answer; });
+    if (t === "short") { var n = norm(a); return typeof a === "string" && n !== "" && (it.accept || []).some(function (x) { return norm(x) === n; }); }
+    if (t === "cloze") return Array.isArray(a) && (it.blanks || []).every(function (acc, k) { var m = norm(a[k]); return m !== "" && acc.some(function (x) { return norm(x) === m; }); });
+    if (t === "number" || t === "range" || t === "axis") return !!a && num(a.v) && Math.abs(a.v - it.answer) <= tol + 1e-9;
+    if (t === "angle") return !!a && num(a.v) && (+it.max === 360 ? circ(a.v, it.answer) : Math.abs(a.v - it.answer)) <= tol + 1e-9;
+    if (t === "order") return seq(a, (it.items || []).length);
+    if (t === "match") return seq(a, (it.pairs || []).length);
+    if (t === "categorize") { var cats = flatCats(it); return Array.isArray(a) && a.length === cats.length && cats.every(function (c, k) { return a[k] === c; }); }
+    if (t === "hotspot") { var z = it.zone || {}; return !!a && num(a.x) && num(a.y) && a.x >= z.x && a.x <= z.x + z.w && a.y >= z.y && a.y <= z.y + z.h; }
+    if (t === "sky") {
+      if (it.pick === "direction") return !!a && num(a.az) && circ(a.az, it.answer) <= (+it.tol || 15) + 1e-9;
+      var names = [].concat(it.answer).map(function (x) { return String(x).toLowerCase(); });
+      return typeof a === "string" && names.indexOf(a.toLowerCase()) >= 0;
+    }
+    return false;
+  }
+  function verdicts(T, A, C) {
+    C = C || [];
     var per = {}, order = [];
     (T.items || []).forEach(function (it, i) {
-      if (!per[it.lesson]) { per[it.lesson] = { ok: 0, total: 0, practice: [], proven: [] }; order.push(it.lesson); }
+      if (!per[it.lesson]) { per[it.lesson] = { ok: 0, total: 0, unsure: 0, practice: [], proven: [] }; order.push(it.lesson); }
       var p = per[it.lesson], a = A[i];
       if (it.type === "practice") {
         var crit = (it.criteria || []).length, ticked = a && a.c ? a.c.filter(Boolean).length : 0;
         var proven = !!(a && a.ev && a.rv && a.rv.ok === true && a.rv.ev === a.ev);
         p.proven.push(proven);
-        p.practice.push(proven ? "full" : !a ? "none" : a.s === "done" && ticked === crit ? "full" : a.s === "no" ? "none" : "partial");
-      } else { p.total++; if (a === it.answer) p.ok++; }
+        p.practice.push(proven ? "full" : !a || a === -1 ? "none" : a.s === "done" && ticked === crit ? "full" : a.s === "no" ? "none" : "partial");
+      } else if (it.type === "open") {
+        p.proven.push(false);
+        p.practice.push(typeof a === "string" && a.trim().length >= 3 ? "full" : "none");
+      } else {
+        p.total++;
+        if (correct(it, a)) { p.ok++; if (C[i] === "u") p.unsure++; }
+      }
     });
     return order.map(function (id) {
       var p = per[id], v;
       var prFull = p.practice.length && p.practice.every(function (x) { return x === "full"; });
       var prNone = !p.practice.length || p.practice.every(function (x) { return x === "none"; });
-      var allOk = p.total === 0 || p.ok === p.total;
+      var allOk = p.total === 0 || (p.ok === p.total && p.unsure === 0);
       if (p.total > 0 && p.ok === 0 && prNone) v = "learn";
       else if (allOk && (p.total >= 2 || p.practice.length) && (!p.practice.length || prFull)) v = p.practice.length ? "proof" : "acquired";
       else v = "review";
       if (v === "proof" && p.proven.every(Boolean)) v = "acquired";
-      return { lesson: id, verdict: v, ok: p.ok, total: p.total };
+      return { lesson: id, verdict: v, ok: p.ok, total: p.total, unsure: p.unsure };
     });
   }
-  function encodeResult(T, A) {
-    return "LEARN-TEST " + btoa(JSON.stringify({ v: 1, id: T.id, a: A }));
+  function encodeResult(T, A, C) {
+    var json = JSON.stringify({ v: 2, id: T.id, a: A, c: C });
+    return "LEARN-TEST " + btoa(unescape(encodeURIComponent(json)));
   }
+  function shuffled(n, avoidIdentity) {
+    var p = [];
+    for (var k = 0; k < n; k++) p.push(k);
+    for (var tries = 0; tries < 6; tries++) {
+      for (var j = n - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), x = p[j]; p[j] = p[r]; p[r] = x; }
+      if (!avoidIdentity || n < 2 || p.some(function (x, k) { return x !== k; })) break;
+    }
+    return p;
+  }
+  function answered(it, a) {
+    if (a == null) return false;
+    if (a === -1) return true;
+    if (it.type === "practice") return !!a.s;
+    if (it.type === "open" || it.type === "short") return typeof a === "string" && a.trim() !== "";
+    if (it.type === "truefalse") return Array.isArray(a) && (it.statements || []).every(function (s, k) { return typeof a[k] === "boolean"; });
+    if (it.type === "match") return Array.isArray(a) && (it.pairs || []).every(function (p, k) { return typeof a[k] === "number"; });
+    if (it.type === "categorize") return Array.isArray(a) && flatCats(it).every(function (c, k) { return typeof a[k] === "number"; });
+    if (it.type === "cloze") return Array.isArray(a) && (it.blanks || []).some(function (b, k) { return a[k] && String(a[k]).trim(); });
+    if (it.type === "multi") return Array.isArray(a) && a.length > 0;
+    return true;
+  }
+  function unitText(it, v) { return v + (it.unit ? (/^°/.test(it.unit) ? "" : " ") + it.unit : ""); }
+  function rightText(it) {
+    var t = it.type;
+    if (t === "choice") return (it.options || [])[it.answer];
+    if (t === "multi") return (it.answers || []).map(function (k) { return (it.options || [])[k]; }).join(" · ");
+    if (t === "truefalse") return (it.statements || []).map(function (s) { return s.answer ? "Vrai" : "Faux"; }).join(" · ");
+    if (t === "short") return (it.accept || [])[0];
+    if (t === "cloze") return (it.blanks || []).map(function (b) { return b[0]; }).join(" · ");
+    if (t === "number" || t === "range" || t === "axis") return unitText(it, it.answer) + (it.tol ? " (à " + unitText(it, it.tol) + " près)" : "");
+    if (t === "angle") return it.answer + "°" + (it.tol ? " (à " + it.tol + "° près)" : "");
+    if (t === "order") return (it.items || []).join(" → ");
+    if (t === "match") return (it.pairs || []).map(function (p) { return p[0] + " → " + p[1]; }).join(" · ");
+    if (t === "categorize") return (it.categories || []).map(function (c) { return c.name + " : " + (c.items || []).join(", "); }).join(" · ");
+    if (t === "hotspot") return "la zone entourée sur l'image";
+    if (t === "spot") return "ligne " + (it.answer + 1) + " : " + (it.lines || [])[it.answer];
+    if (t === "sky") {
+      if (it.pick === "direction") return Math.round(it.answer) + "° (" + cardinal(it.answer) + ")";
+      return [].concat(it.answer).map(function (n) { var s = skyStar(n); return s ? s.label : n; }).join(" ou ");
+    }
+    return "";
+  }
+
   function renderTest(app) {
     var id = route().arg;
     var meta = (C.tests || []).filter(function (t) { return t.id === id; })[0];
     var us = meta ? testUnits(meta) : "course";
     var unit = Array.isArray(us) && us.length === 1 ? C.units.filter(function (u) { return String(u.n) === us[0]; })[0] : null;
-    app.innerHTML = '<div class="' + (unit ? pal(unit) : "pal-0") + '"><div class="wrap narrow"><header class="block">' +
-      '<a class="back" href="' + (unit ? unitHref(unit) : HOME) + '">' + ico(UI.left) + (unit ? "Unité " + esc(unit.n) + " · " + esc(unit.title) : "Toutes les unités") + "</a>" +
-      '<span class="eyebrow">' + esc(meta ? MODE[meta.mode] || "Test" : "Test") + '</span><h1 class="display" id="ttitle" style="font-size:clamp(32px,4.4vw,44px);line-height:1.05">' +
-      esc(meta ? meta.title : "Test") + '</h1><div id="tintro"></div></header><div id="titems" class="block" style="gap:18px"></div><div id="tfoot" class="block"></div></div></div>';
-    if (!id) { document.getElementById("titems").innerHTML = '<p class="missing">Aucun test indiqué.</p>'; return; }
+    app.innerHTML = '<div class="tp ' + (unit ? pal(unit) : "pal-0") + '" id="tp" data-unit="' + (unit ? esc(unit.n) : "") + '"></div>';
+    if (!id) { document.getElementById("tp").innerHTML = '<p class="missing">Aucun test indiqué.</p>'; return; }
     window.TEST = null;
     var s = document.createElement("script");
     s.src = "tests/" + encodeURIComponent(id) + ".js";
     s.onload = function () {
-      if (window.TEST && window.TEST.id === id) fillTest(window.TEST);
-      else document.getElementById("titems").innerHTML = '<p class="missing">Le fichier de ce test ne correspond pas (id attendu : ' + esc(id) + ").</p>";
+      if (!(window.TEST && window.TEST.id === id)) { document.getElementById("tp").innerHTML = '<p class="missing">Le fichier de ce test ne correspond pas (id attendu : ' + esc(id) + ").</p>"; return; }
+      var T = window.TEST;
+      if (needsSky(T.items)) loadSky(function () { fillTest(T, meta, unit); }); else fillTest(T, meta, unit);
     };
-    s.onerror = function () { document.getElementById("titems").innerHTML = missingCmd("Ce test n'existe pas encore. Lancez cette commande dans Claude Code, depuis le dossier du cours, pour en créer un :", "/learn:test-me"); };
+    s.onerror = function () { document.getElementById("tp").innerHTML = missingCmd("Ce test n'existe pas encore. Lancez cette commande dans Claude Code, depuis le dossier du cours, pour en créer un :", "/learn:test-me"); };
     document.body.appendChild(s);
   }
-  function fillTest(T) {
-    var key = "learn-test-" + T.id, A = [], submitted = false, at = "";
-    try { var saved = JSON.parse(localStorage.getItem(key) || "null"); if (saved && Array.isArray(saved.a)) { A = saved.a; submitted = !!saved.done; at = saved.at || ""; } } catch (e) { /* storage unavailable */ }
-    /* Published course: answers also live in db `answers/<test id>` (same shape as the LEARN-TEST code),
-       so /learn:test-me reads them without a pasted code; photos go to assets, sample checks them. */
+  function fillTest(T, meta, unit) {
+    var items = T.items || [], n = items.length, root = document.getElementById("tp");
+    var key = "learn-test-" + T.id, A = [], CF = [], submitted = false, at = "", CUR = -1, REVIEW = false, SEL = {};
+    try {
+      var saved = JSON.parse(localStorage.getItem(key) || "null");
+      if (saved && Array.isArray(saved.a)) { A = saved.a; CF = saved.c || []; submitted = !!saved.done; at = saved.at || ""; CUR = typeof saved.cur === "number" ? saved.cur : -1; }
+    } catch (e) { /* storage unavailable */ }
+    /* Shuffled once per page load: the learner cannot learn the positions by heart. */
+    var PERM = items.map(function (it) {
+      if (it.type === "choice" || it.type === "multi") return shuffled((it.options || []).length, false);
+      if (it.type === "order") return shuffled((it.items || []).length, true);
+      if (it.type === "match") return shuffled((it.pairs || []).length, true);
+      if (it.type === "categorize") return shuffled(flatCats(it).length, false);
+      return null;
+    });
     var CAP = { db: null, assets: null, sample: null, images: null }, ref = null, writing = false, again = false, timer = null;
     var BLOBS = {}, BUSY = {}, MSG = {};
-    function plain() { var out = []; for (var k = 0; k < (T.items || []).length; k++) out.push(A[k] == null ? null : A[k]); return out; }
+    function plain(x) { var out = []; for (var k = 0; k < n; k++) out.push(x[k] == null ? null : x[k]); return out; }
     function push() {
       if (!ref) return;
       if (writing) { again = true; return; }
       writing = true;
-      ref.set({ v: 1, id: T.id, a: plain(), done: submitted, at: at, verdicts: submitted ? verdicts(T, A) : [] }).catch(function () { /* the code below stays the fallback */ })
+      ref.set({ v: 2, id: T.id, a: plain(A), c: plain(CF), done: submitted, at: at, verdicts: submitted ? verdicts(T, A, CF) : [] }).catch(function () { /* the code stays the fallback */ })
         .then(function () { writing = false; if (again) { again = false; push(); } });
     }
     function save() {
       at = new Date().toISOString();
-      try { localStorage.setItem(key, JSON.stringify({ a: A, done: submitted, at: at })); } catch (e) { /* storage unavailable */ }
+      try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR })); } catch (e) { /* storage unavailable */ }
       if (ref) { clearTimeout(timer); timer = setTimeout(push, 700); }
     }
-    document.title = T.title;
-    document.getElementById("ttitle").textContent = T.title;
-    var n = (T.items || []).length;
-    document.getElementById("tintro").innerHTML = (T.intro ? '<p class="lead">' + esc(T.intro) + "</p>" : "") +
-      '<p class="muted" style="margin-top:8px">' + (function () {
-        var p = (T.items || []).filter(function (it) { return it.type === "practice"; }).length;
-        return plural(n - p, "question", "questions") + (p ? " et " + plural(p, "épreuve pratique", "épreuves pratiques") : "");
-      })() + " · « Je ne sais pas » est une bonne réponse quand c'est vrai : le test sert à trier, pas à noter.</p>";
     var lessonTitle = {};
     ORDER.forEach(function (o) { lessonTitle[o.lesson.id] = o.lesson.title; });
-    function draw() {
-      var html = (T.items || []).map(function (it, i) {
-        var a = A[i], body;
-        if (it.type === "practice") {
-          var st = a || { s: null, c: [] };
-          body = '<p class="prose">' + inline(it.task) + "</p>" +
-            (it.criteria || []).map(function (c, k) {
-              return '<label class="crit"><input type="checkbox" data-i="' + i + '" data-c="' + k + '"' + (st.c && st.c[k] ? " checked" : "") + (submitted ? " disabled" : "") + "><span>" + inline(c) + "</span></label>";
-            }).join("") +
-            '<div class="pstate">' + [["done", "Je l'ai fait"], ["unsure", "Pas sûr"], ["no", "Pas fait"]].map(function (o) {
-              return '<button type="button" class="opt' + (st.s === o[0] ? " picked" : "") + '" data-i="' + i + '" data-s="' + o[0] + '"' + (submitted ? " disabled" : "") + ">" + o[1] + "</button>";
-            }).join("") + "</div>" +
-            (it.evidence ? '<p class="muted">' + ico(UI.chat) + (CAP.assets ? " Preuve : " : " Preuve à envoyer à votre professeur : ") + esc(it.evidence) + "</p>" : "") +
-            proofBox(it, i, st);
-        } else {
-          var opts = (it.options || []).map(function (o, k) {
-            var cls = "opt";
-            if (submitted) cls += k === it.answer ? " ok" : a === k ? " ko" : "";
-            else if (a === k) cls += " picked";
-            return '<button type="button" class="' + cls + '" data-i="' + i + '" data-k="' + k + '"' + (submitted ? " disabled" : "") + ">" + esc(o) + "</button>";
-          }).join("") + '<button type="button" class="opt dk' + (a === -1 ? (submitted ? " ko" : " picked") : "") + '" data-i="' + i + '" data-k="-1"' + (submitted ? " disabled" : "") + ">Je ne sais pas</button>";
-          body = (it.image ? '<img src="' + esc(safeUrl(it.image)) + '" alt="' + esc(it.alt || "") + '" style="border-radius:12px">' : "") + '<div class="opts">' + opts + "</div>" +
-            (submitted && it.explain ? '<p class="fb ' + (a === it.answer ? "ok" : a === -1 ? "dk" : "ko") + '">' + inline(it.explain) + "</p>" : "");
-        }
-        return '<section class="panel q"><div class="qhead"><span class="qnum">' + (i + 1) + "</span><h2>" + esc(it.type === "practice" ? (it.title || "Épreuve pratique") : it.question) + "</h2></div>" + body +
-          (submitted ? '<span class="qtag">Leçon ' + esc(it.lesson) + (lessonTitle[it.lesson] ? " · " + esc(lessonTitle[it.lesson]) : "") + "</span>" : "") + "</section>";
-      }).join("");
-      document.getElementById("titems").innerHTML = html;
-      var answered = A.filter(function (x, i) { return x != null && (T.items[i].type !== "practice" || x.s); }).length;
-      var foot;
-      if (!submitted) {
-        foot = '<div class="pager"><span class="muted">' + answered + " / " + n + " répondues</span>" +
-          '<button type="button" class="btn" id="tsubmit"' + (answered < n ? " disabled" : "") + ">Voir mon bilan" + ico(UI.right) + "</button></div>";
-      } else {
-        var vs = verdicts(T, A), code = encodeResult(T, A);
-        foot = '<section class="panel"><h2 class="section" style="margin-bottom:12px">Votre bilan</h2><ul class="verdicts">' + vs.map(function (v) {
-          var V = VERDICT[v.verdict];
-          return '<li><span class="' + V.cls + '">' + ico(V.icon) + '</span><span class="id">' + esc(v.lesson) + "</span><span class=\"grow\">" + esc(lessonTitle[v.lesson] || "") +
-            "</span><b>" + V.text + "</b></li>";
-        }).join("") + "</ul></section>" +
-          (ref ? '<section class="panel"><h2 class="section">Résultat enregistré</h2><p class="muted" style="margin:8px 0 12px">Votre professeur le lit dans le cours : dites-lui simplement « j\'ai fini le test ' + esc(T.id) + ' ».' +
-            (vs.some(function (v) { return v.verdict === "proof"; }) ? " Pour une épreuve pratique, envoyez la photo ci-dessus et faites-la vérifier." : "") + "</p>" +
-            '<details><summary class="muted">Code de secours, si le professeur ne trouve pas le résultat</summary><pre class="code" id="tcode">' + esc(code) + "</pre></details>" +
-            '<div class="pager" style="margin-top:12px"><button type="button" class="btn ghost" id="treset">Recommencer</button><span></span></div></section>'
-          : '<section class="panel"><h2 class="section">Envoyez le résultat à votre professeur</h2><p class="muted" style="margin:8px 0 12px">Copiez ce code et collez-le dans la conversation : le programme sera mis à jour d\'après vos réponses' +
-          (vs.some(function (v) { return v.verdict === "proof"; }) ? ", et votre professeur vous demandera la preuve des épreuves pratiques" : "") + '.</p>' +
-          '<pre class="code" id="tcode">' + esc(code) + '</pre><div class="pager" style="margin-top:12px"><button type="button" class="btn ghost" id="treset">Recommencer</button><button type="button" class="btn" id="tcopy">Copier le code</button></div></section>');
-      }
-      document.getElementById("tfoot").innerHTML = foot;
+    document.title = T.title;
+    var back = unit ? '<a class="tp-back" href="' + unitHref(unit) + '">' + ico(UI.left) + "Unité " + esc(unit.n) + "</a>" : '<a class="tp-back" href="' + HOME + '">' + ico(UI.left) + "Le cours</a>";
+
+    function progress(i) {
+      var seg = "";
+      for (var k = 0; k < n; k++) seg += '<i class="' + (k === i ? "here" : answered(items[k], A[k]) ? "done" : "") + '"></i>';
+      return '<div class="tp-progress" aria-hidden="true" style="grid-template-columns:repeat(' + n + ',minmax(0,1fr))">' + seg + "</div>";
     }
-    var root = document.getElementById("titems").parentNode;
+    function illus(it) {
+      if (it.type === "sky") return "";
+      if (it.view) return skyHolder(it.view, {}, "illus");
+      if (it.image && it.type !== "hotspot") return '<img class="tp-img" src="' + esc(safeUrl(it.image)) + '" alt="' + esc(it.alt || "") + '">';
+      return "";
+    }
+    function stage(it, i) {
+      var k = KIND[it.type] || ["Question", UI.quiz], q = it.type === "practice" ? (it.title || "Épreuve pratique") : it.question;
+      var night = it.type === "sky";
+      var skyStage = "";
+      if (night) {
+        var a = A[i], o = { shift: 0 };
+        if (it.pick === "direction") { if (a && a !== -1) o.pickAz = a.az; } else if (typeof a === "string") o.pick = a;
+        if (REVIEW) { o.reveal = true; if (it.pick === "direction") { o.rightAz = +it.answer; o.tol = +it.tol || 15; } else o.right = [].concat(it.answer); }
+        skyStage = '<div class="tp-sky' + (REVIEW ? "" : " pickable") + '" data-skyitem="' + i + '">' + skyHolder(it.view || {}, o) + "</div>";
+      }
+      return '<header class="tp-stage' + (night ? " night" : "") + '">' + progress(i) +
+        '<div class="tp-top">' + back + "<span>" + (i + 1) + " / " + n + "</span></div>" +
+        '<div class="tp-q"><span class="tp-kind">' + ico(k[1]) + esc(k[0]) + "</span><h1>" + esc(q) + "</h1>" + illus(it) + "</div>" + skyStage + "</header>";
+    }
+    function dis() { return REVIEW ? " disabled" : ""; }
+    function inputHtml(it, i) {
+      var a = A[i], t = it.type, h = "", P = PERM[i];
+      if (t === "choice" || t === "multi") {
+        h = '<div class="opts">' + P.map(function (k) {
+          var on = t === "choice" ? a === k : Array.isArray(a) && a.indexOf(k) >= 0, cls = "opt" + (t === "multi" ? " box" : "");
+          if (REVIEW) { var good = t === "choice" ? k === it.answer : (it.answers || []).indexOf(k) >= 0; cls += good ? " ok" : on ? " ko" : ""; }
+          else if (on) cls += " picked";
+          return '<button type="button" class="' + cls + '" data-k="' + k + '" aria-pressed="' + on + '"' + dis() + ">" + (t === "multi" ? '<span class="tick">' + (on ? ico(UI.check) : "") + "</span>" : "") + esc(it.options[k]) + "</button>";
+        }).join("") + "</div>";
+      } else if (t === "truefalse") {
+        h = '<ul class="tf">' + (it.statements || []).map(function (s, k) {
+          var v = Array.isArray(a) ? a[k] : null;
+          return "<li><span>" + esc(s.text) + '</span><span class="tf-b">' + [true, false].map(function (b) {
+            var cls = "opt sm" + (REVIEW ? (b === !!s.answer ? " ok" : v === b ? " ko" : "") : v === b ? " picked" : "");
+            return '<button type="button" class="' + cls + '" data-tf="' + k + ":" + (b ? 1 : 0) + '" aria-pressed="' + (v === b) + '"' + dis() + ">" + (b ? "Vrai" : "Faux") + "</button>";
+          }).join("") + "</span></li>";
+        }).join("") + "</ul>";
+      } else if (t === "short") {
+        h = '<label class="lbl" for="in-' + i + '">Ta réponse</label><input class="field" id="in-' + i + '" type="text" autocomplete="off" data-short value="' + esc(typeof a === "string" ? a : "") + '"' + dis() + ">";
+      } else if (t === "cloze") {
+        var parts = String(it.text || "").split("[[]]"), arr = Array.isArray(a) ? a : [];
+        h = '<div class="cloze' + (it.code ? " code-like" : "") + '">' + parts.map(function (p, k) {
+          return esc(p) + (k < parts.length - 1 ? '<input class="gap" type="text" autocomplete="off" aria-label="Trou ' + (k + 1) + '" data-gap="' + k + '" size="' + Math.max(4, ((it.blanks || [])[k] || [""])[0].length + 2) + '" value="' + esc(arr[k] || "") + '"' + dis() + ">" : "");
+        }).join("") + "</div>";
+      } else if (t === "number") {
+        h = '<label class="lbl" for="in-' + i + '">Ta réponse</label><div class="numrow"><input class="field" id="in-' + i + '" type="number" step="any" inputmode="decimal" data-num value="' + (a && a !== -1 ? a.v : "") + '"' + dis() + ">" + (it.unit ? "<b>" + esc(it.unit) + "</b>" : "") + "</div>";
+      } else if (t === "range" || t === "axis" || t === "angle") {
+        var mn = t === "angle" ? 0 : +it.min, mx = t === "angle" ? (+it.max === 360 ? 359 : 180) : +it.max, st = +it.step || 1;
+        var val = a && a !== -1 ? a.v : (t === "angle" ? 0 : Math.round((mn + mx) / 2 / st) * st);
+        var vis = t === "angle" ? dial(val, it) : t === "axis" ? axisSvg(it, val) : "";
+        h = vis + '<output class="big" data-out>' + (a && a !== -1 ? (t === "angle" ? val + "°" : esc(unitText(it, val))) : "—") + "</output>" +
+          '<input class="rng" type="range" min="' + mn + '" max="' + mx + '" step="' + st + '" value="' + val + '" data-rng aria-label="Ta valeur"' + dis() + ">" +
+          '<div class="rng-scale" aria-hidden="true"><span>' + esc(t === "angle" ? mn + "°" : unitText(it, mn)) + "</span><span>" + esc(t === "angle" ? mx + "°" : unitText(it, mx)) + "</span></div>";
+      } else if (t === "order") {
+        var cur = Array.isArray(a) ? a : P;
+        h = '<ol class="ord">' + cur.map(function (k, pos) {
+          return '<li><b>' + (pos + 1) + "</b><span>" + esc(it.items[k]) + '</span><span class="mv"><button type="button" class="ib" aria-label="Monter" data-mv="' + pos + ':-1"' + (pos === 0 || REVIEW ? " disabled" : "") + ">" + ico(UI.up) +
+            '</button><button type="button" class="ib" aria-label="Descendre" data-mv="' + pos + ':1"' + (pos === cur.length - 1 || REVIEW ? " disabled" : "") + ">" + ico(UI.down) + "</button></span></li>";
+        }).join("") + "</ol>" + (REVIEW ? "" : '<button type="button" class="btn ghost" data-keep>C\'est le bon ordre</button>');
+      } else if (t === "match") {
+        var arrm = Array.isArray(a) ? a : [];
+        h = '<div class="match">' + (it.pairs || []).map(function (p, k) {
+          return '<label class="mrow"><span>' + esc(p[0]) + '</span><select data-match="' + k + '"' + dis() + '><option value="">Choisir…</option>' +
+            P.map(function (r) { return '<option value="' + r + '"' + (arrm[k] === r ? " selected" : "") + ">" + esc(it.pairs[r][1]) + "</option>"; }).join("") + "</select></label>";
+        }).join("") + "</div>";
+      } else if (t === "categorize") {
+        var flat = [], arrc = Array.isArray(a) ? a : [];
+        (it.categories || []).forEach(function (c) { (c.items || []).forEach(function (x) { flat.push(x); }); });
+        var pool = P.filter(function (k) { return typeof arrc[k] !== "number"; }).map(function (k) { return '<button type="button" class="chip' + (SEL[i] === k ? " sel" : "") + '" data-chip="' + k + '"' + dis() + ">" + esc(flat[k]) + "</button>"; }).join("");
+        h = '<div class="pool">' + (pool || '<span class="muted">Tout est rangé.</span>') + '</div><p class="hint">Touche un élément, puis sa famille.</p><div class="buckets">' +
+          (it.categories || []).map(function (c, ci) {
+            var inB = P.filter(function (k) { return arrc[k] === ci; }).map(function (k) { return '<button type="button" class="chip in' + (REVIEW ? (flatCats(it)[k] === ci ? " ok" : " ko") : "") + '" data-chip="' + k + '"' + dis() + ">" + esc(flat[k]) + "</button>"; }).join("");
+            return '<div class="bucket"><button type="button" class="bk" data-bucket="' + ci + '"' + dis() + ">" + esc(c.name) + "</button><div>" + inB + "</div></div>";
+          }).join("") + "</div>";
+      } else if (t === "hotspot") {
+        var z = it.zone || {};
+        h = '<div class="hot" data-hot><img src="' + esc(safeUrl(it.image)) + '" alt="' + esc(it.alt || "") + '">' +
+          (REVIEW ? '<span class="zone" style="left:' + z.x + "%;top:" + z.y + "%;width:" + z.w + "%;height:" + z.h + '%"></span>' : "") +
+          (a && a !== -1 ? '<span class="dot" style="left:' + a.x + "%;top:" + a.y + '%"></span>' : "") + "</div>" + (REVIEW ? "" : '<p class="hint">Touche l\'image : le point se place où tu touches.</p>');
+      } else if (t === "spot") {
+        h = '<div class="spot' + (it.code ? " code-like" : "") + '">' + (it.lines || []).map(function (l, k) {
+          var cls = "line" + (REVIEW ? (k === it.answer ? " ok" : a === k ? " ko" : "") : a === k ? " picked" : "");
+          return '<button type="button" class="' + cls + '" data-spot="' + k + '"' + dis() + "><i>" + (k + 1) + "</i>" + esc(l) + "</button>";
+        }).join("") + "</div>";
+      } else if (t === "sky") {
+        var a2 = A[i];
+        h = '<p class="hint">' + (REVIEW ? "" : it.pick === "direction" ? "Touche l'horizon dans la direction choisie." : "Touche une étoile dans le ciel.") +
+          (a2 && a2 !== -1 && !REVIEW ? " " + (it.pick === "direction" ? "Direction choisie : " + a2.az + "° (" + cardinal(a2.az) + ")." : "Étoile choisie. Touche une autre étoile pour changer.") : "") + "</p>";
+      } else if (t === "open") {
+        h = '<label class="lbl" for="in-' + i + '">Ta réponse, relue par ton professeur</label><textarea class="field" id="in-' + i + '" rows="5" data-open' + dis() + ">" + esc(typeof a === "string" ? a : "") + "</textarea>" +
+          (it.criteria && it.criteria.length && REVIEW ? '<p class="hint">Ce que le professeur regardera : ' + esc(it.criteria.join(" · ")) + "</p>" : "");
+      } else if (t === "practice") {
+        var st2 = a && a !== -1 ? a : { s: null, c: [] };
+        h = '<p class="prose">' + inline(it.task) + "</p>" + (it.criteria || []).map(function (c, k) {
+          return '<label class="crit"><input type="checkbox" data-c="' + k + '"' + (st2.c && st2.c[k] ? " checked" : "") + dis() + "><span>" + inline(c) + "</span></label>";
+        }).join("") + '<div class="pstate">' + [["done", "Je l'ai fait"], ["unsure", "Pas sûr"], ["no", "Pas fait"]].map(function (o) {
+          return '<button type="button" class="opt' + (st2.s === o[0] ? " picked" : "") + '" data-s="' + o[0] + '"' + dis() + ">" + o[1] + "</button>";
+        }).join("") + "</div>" + (it.evidence ? '<p class="muted">' + ico(UI.chat) + (CAP.assets ? " Preuve : " : " Preuve à envoyer à ton professeur : ") + esc(it.evidence) + "</p>" : "") + proofBox(it, i, st2);
+      }
+      return h;
+    }
+    function dial(v, it) {
+      var full = +it.max === 360, cx = 170, cy = full ? 170 : 175, R = 140, ticks = "", labs = "";
+      var span = full ? 360 : 180;
+      for (var d = 0; d <= span; d += 5) {
+        if (full && d === 360) break;
+        var big = d % 45 === 0, ang = (full ? 90 - d : 180 - d) * RAD, r1 = R - (big ? 14 : 7);
+        ticks += "M" + f1(cx + r1 * Math.cos(ang)) + " " + f1(cy - r1 * Math.sin(ang)) + "L" + f1(cx + R * Math.cos(ang)) + " " + f1(cy - R * Math.sin(ang));
+        if (big) labs += '<text x="' + f1(cx + (R - 32) * Math.cos(ang)) + '" y="' + f1(cy - (R - 32) * Math.sin(ang) + 5) + '">' + d + "°</text>";
+      }
+      var a = (full ? 90 - v : 180 - v) * RAD;
+      return '<svg class="dial" data-dial viewBox="0 0 340 ' + (full ? 340 : 200) + '" role="img" aria-label="Rapporteur, aiguille à ' + v + ' degrés">' +
+        (full ? '<circle cx="' + cx + '" cy="' + cy + '" r="' + R + '" class="face"></circle>' : '<path class="face" d="M' + (cx - R) + " " + cy + "A" + R + " " + R + " 0 0 1 " + (cx + R) + " " + cy + 'Z"></path>') +
+        '<path class="ticks" d="' + ticks + '"></path>' + labs +
+        (full ? "" : '<path class="ref" d="M' + cx + " " + cy + "L" + (cx - R) + " " + cy + '"></path>' + (it.ref ? '<text class="reflab" x="' + (cx - R) + '" y="' + (cy + 20) + '">' + esc(it.ref) + "</text>" : "")) +
+        '<path class="needle" d="M' + cx + " " + cy + "L" + f1(cx + (R - 6) * Math.cos(a)) + " " + f1(cy - (R - 6) * Math.sin(a)) + '"></path>' +
+        '<circle class="knob" cx="' + f1(cx + (R - 6) * Math.cos(a)) + '" cy="' + f1(cy - (R - 6) * Math.sin(a)) + '" r="12"></circle><circle class="hub" cx="' + cx + '" cy="' + cy + '" r="6"></circle></svg>';
+    }
+    function axisSvg(it, v) {
+      var mn = +it.min, mx = +it.max, x0 = 24, x1 = 316, X = function (x) { return x0 + (x - mn) / (mx - mn) * (x1 - x0); }, ticks = "", labs = "";
+      var marks = it.marks && it.marks.length ? it.marks : [mn, (mn + mx) / 2, mx];
+      marks.forEach(function (m) { ticks += "M" + f1(X(m)) + " 70v12"; labs += '<text x="' + f1(X(m)) + '" y="102">' + esc(unitText(it, m)) + "</text>"; });
+      var px = X(Math.max(mn, Math.min(mx, v)));
+      return '<svg class="axis" viewBox="0 0 340 112" role="img" aria-label="Axe de ' + esc(unitText(it, mn)) + " à " + esc(unitText(it, mx)) + '"><path class="line" d="M' + x0 + " 76H" + x1 + '"></path><path class="ticks" d="' + ticks + '"></path>' + labs +
+        '<path class="needle" d="M' + f1(px) + ' 26v50"></path><circle class="knob" cx="' + f1(px) + '" cy="24" r="12"></circle></svg>';
+    }
+    function confidence(it, i) {
+      if (!AUTO[it.type] || REVIEW) return "";
+      var a = A[i], c = a === -1 ? "idk" : CF[i] || (a != null ? "s" : "");
+      return '<div class="conf"><span>À quel point es-tu sûr ?</span><div role="group" aria-label="Confiance">' +
+        [["s", "Sûr"], ["u", "Hésitant"], ["idk", "Je ne sais pas"]].map(function (o) {
+          return '<button type="button" data-conf="' + o[0] + '" aria-pressed="' + (c === o[0]) + '"' + (o[0] !== "idk" && (a == null || a === -1) && !SLIDE[it.type] ? " disabled" : "") + ">" + o[1] + "</button>";
+        }).join("") + "</div></div>";
+    }
+    function feedback(it, i) {
+      if (!REVIEW) return "";
+      var a = A[i];
+      if (it.type === "practice" || it.type === "open") return '<p class="fb dk">' + (it.type === "open" ? "Ton professeur lira ta réponse." : "Ton professeur verra ta preuve.") + (it.explain ? " " + inline(it.explain) : "") + "</p>";
+      var ok = correct(it, a), cls = ok ? (CF[i] === "u" ? "rev" : "ok") : a === -1 ? "dk" : "ko";
+      var head = ok ? (CF[i] === "u" ? "Juste, mais tu hésitais : à revoir." : "Juste.") : a === -1 ? "Tu ne savais pas." : "Pas tout à fait.";
+      return '<div class="tp-fb ' + cls + '"><b>' + head + "</b>" + (ok ? "" : '<span>Réponse attendue : ' + esc(rightText(it)) + "</span>") + (it.explain ? "<span>" + inline(it.explain) + "</span>" : "") + "</div>";
+    }
+    function nav(i) {
+      var last = i === n - 1, ok = answered(items[i], A[i]);
+      var next = REVIEW ? (last ? '<button type="button" class="btn" data-go="bilan">Retour au bilan' + ico(UI.right) + "</button>" : '<button type="button" class="btn" data-go="' + (i + 1) + '">Suivante' + ico(UI.right) + "</button>")
+        : last ? '<button type="button" class="btn" data-go="submit"' + (ok ? "" : " disabled") + ">Voir mon bilan" + ico(UI.right) + "</button>"
+          : '<button type="button" class="btn" data-go="' + (i + 1) + '"' + (ok ? "" : " disabled") + ">Suivant" + ico(UI.right) + "</button>";
+      var skip = !REVIEW && (items[i].type === "open") ? '<button type="button" class="btn ghost" data-skip>Passer</button>' : "";
+      return '<div class="tp-nav"><button type="button" class="btn ghost ib-lg" aria-label="Question précédente" data-go="' + (i - 1) + '"' + (i === 0 ? " disabled" : "") + ">" + ico(UI.left) + "</button>" + skip + next + "</div>";
+    }
+    function intro() {
+      var kinds = {};
+      items.forEach(function (it) { kinds[(KIND[it.type] || ["Question"])[0]] = 1; });
+      return '<header class="tp-stage tall"><div class="tp-top">' + back + "<span>" + esc(meta ? MODE[meta.mode] || "Test" : "Test") + '</span></div><div class="tp-q"><span class="tp-kind">' + ico(UI.quiz) + plural(n, "question", "questions") + "</span><h1>" + esc(T.title) + "</h1>" +
+        (T.intro ? '<p class="lead">' + esc(T.intro) + "</p>" : "") + "</div></header>" +
+        '<section class="tp-sheet"><p>' + esc(Object.keys(kinds).join(" · ")) + '</p><p class="muted">Pour chaque réponse, dis si tu es sûr ou si tu hésites. « Je ne sais pas » est une bonne réponse quand c\'est vrai : le test sert à trier, pas à noter.</p>' +
+        '<div class="tp-nav"><span></span><button type="button" class="btn" data-go="0">Commencer' + ico(UI.right) + "</button></div></section>";
+    }
+    function bilan() {
+      var vs = verdicts(T, A, CF), code = encodeResult(T, A, CF), cnt = { acquired: 0, review: 0, learn: 0, proof: 0 };
+      vs.forEach(function (v) { cnt[v.verdict]++; });
+      var tiles = [["acquired", "acquises"], ["review", "à revoir"], ["learn", "à apprendre"]].concat(cnt.proof ? [["proof", "preuve attendue"]] : []).map(function (x) {
+        return '<div class="tile ' + VERDICT[x[0]].cls + '"><b>' + cnt[x[0]] + "</b><span>" + x[1] + "</span></div>";
+      }).join("");
+      var rows = vs.map(function (v) {
+        var V = VERDICT[v.verdict], detail = v.total ? v.ok + " / " + v.total + " justes" + (v.unsure ? " · " + v.unsure + " en hésitant" : "") : "";
+        return '<li><span class="vi ' + V.cls + '">' + ico(V.icon) + '</span><span class="grow"><span class="t">' + esc(lessonTitle[v.lesson] || v.lesson) + '</span><span class="d">' + esc(v.lesson) + (detail ? " · " + detail : "") + "</span></span><b class=\"" + V.cls + '">' + V.text + "</b></li>";
+      }).join("");
+      var send = ref ? '<p class="muted">Résultat enregistré : dis simplement à ton professeur « j\'ai fini le test ' + esc(T.id) + " ».</p><details><summary class=\"muted\">Code de secours</summary><pre class=\"code\" id=\"tcode\">" + esc(code) + "</pre></details>"
+        : '<p class="muted">Copie ce code et colle-le dans la conversation avec ton professeur : le programme saute ce que tu sais déjà.</p><pre class="code" id="tcode">' + esc(code) + '</pre><button type="button" class="btn" id="tcopy">' + ico(UI.copy) + "Copier le code</button>";
+      return '<header class="tp-stage"><div class="tp-top">' + back + "<span>" + esc(meta ? MODE[meta.mode] || "Test" : "Test") + '</span></div><div class="tp-q"><h1>Ton bilan</h1><p class="lead">' + esc(T.title) + "</p></div></header>" +
+        '<section class="tp-sheet"><div class="tiles">' + tiles + '</div><ul class="vlist">' + rows + "</ul>" +
+        '<button type="button" class="btn ghost" data-go="review">Voir les corrections</button>' + send +
+        '<button type="button" class="btn ghost" id="treset">Recommencer</button></section>';
+    }
+    function draw() {
+      var html;
+      if (submitted && !REVIEW) html = bilan();
+      else if (CUR < 0 || CUR >= n) html = intro();
+      else { var it = items[CUR]; html = stage(it, CUR) + '<section class="tp-sheet" data-i="' + CUR + '">' + inputHtml(it, CUR) + feedback(it, CUR) + confidence(it, CUR) + nav(CUR) + "</section>"; }
+      root.innerHTML = html;
+    }
+    function refreshNav() {
+      if (CUR < 0 || CUR >= n) return;
+      var box = root.querySelector(".tp-nav"), cf = root.querySelector(".conf");
+      if (box) box.outerHTML = nav(CUR);
+      if (cf) cf.outerHTML = confidence(items[CUR], CUR);
+      var segs = root.querySelectorAll(".tp-progress i");
+      if (segs[CUR] && answered(items[CUR], A[CUR])) segs[CUR].className = "here";
+    }
+    function set(i, v, redraw) {
+      A[i] = v;
+      if (v === -1) CF[i] = null; else if (!CF[i]) CF[i] = "s";
+      save();
+      if (redraw) draw(); else refreshNav();
+    }
+    function go(where) {
+      if (where === "submit") { submitted = true; REVIEW = false; save(); draw(); window.scrollTo(0, 0); return; }
+      if (where === "review") { REVIEW = true; CUR = 0; draw(); window.scrollTo(0, 0); return; }
+      if (where === "bilan") { REVIEW = false; draw(); window.scrollTo(0, 0); return; }
+      CUR = Math.max(0, Math.min(n - 1, +where));
+      if (!submitted) save();
+      draw(); window.scrollTo(0, 0);
+    }
     root.addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (!b || b.disabled) return;
-      if (b.id === "tsubmit") { submitted = true; save(); draw(); window.scrollTo(0, 0); return; }
-      if (b.id === "treset") { A = []; submitted = false; save(); draw(); window.scrollTo(0, 0); return; }
+      var b = e.target.closest("button, [data-hot], .tp-sky.pickable [data-sky]");
+      if (!b) return;
+      if (b.disabled) return;
+      var i = CUR, it = items[i];
       if (b.id === "tcopy") {
         var txt = document.getElementById("tcode").textContent;
-        var done = function () { b.textContent = "Copié"; };
-        if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () { selectCode(); });
-        else selectCode();
+        var sel = function () { var r = document.createRange(); r.selectNodeContents(document.getElementById("tcode")); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); };
+        if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { b.lastChild.textContent = "Copié"; }, sel); else sel();
         return;
       }
+      if (b.id === "treset") { A = []; CF = []; submitted = false; REVIEW = false; CUR = -1; save(); draw(); window.scrollTo(0, 0); return; }
+      if (b.hasAttribute("data-go")) { go(b.getAttribute("data-go")); return; }
       if (b.hasAttribute("data-rv")) { checkProof(+b.getAttribute("data-rv")); return; }
-      var i = b.getAttribute("data-i");
-      if (i == null) return;
-      i = +i;
-      if (b.hasAttribute("data-s")) { A[i] = A[i] || { s: null, c: [] }; A[i].s = b.getAttribute("data-s"); }
-      else A[i] = +b.getAttribute("data-k");
-      save(); draw();
+      if (!it || REVIEW) return;
+      if (b.hasAttribute("data-skip")) { set(i, -1, false); go(i + 1 < n ? i + 1 : "submit"); return; }
+      if (b.hasAttribute("data-conf")) {
+        var c = b.getAttribute("data-conf");
+        if (c === "idk") { set(i, -1, true); return; }
+        if ((A[i] == null || A[i] === -1) && SLIDE[it.type]) { var rg = root.querySelector("[data-rng]"); A[i] = { v: +rg.value }; var oo = root.querySelector("[data-out]"); if (oo) oo.textContent = it.type === "angle" ? rg.value + "°" : unitText(it, +rg.value); }
+        CF[i] = c; save(); refreshNav();
+        return;
+      }
+      if (b.hasAttribute("data-sky")) {
+        var key = b.getAttribute("data-sky"), got = skyPickAt(key, e, it.pick);
+        if (got != null) set(i, got, true);
+        return;
+      }
+      if (b.hasAttribute("data-hot")) {
+        var img = b.querySelector("img").getBoundingClientRect();
+        if (!img.width || !img.height) return;
+        var cl = function (x) { return Math.max(0, Math.min(100, Math.round(x * 1000) / 10)); };
+        set(i, { x: cl((e.clientX - img.left) / img.width), y: cl((e.clientY - img.top) / img.height) }, true);
+        return;
+      }
+      if (b.hasAttribute("data-k")) {
+        var k = +b.getAttribute("data-k");
+        if (it.type === "multi") { var m = Array.isArray(A[i]) ? A[i].slice() : [], p = m.indexOf(k); if (p >= 0) m.splice(p, 1); else m.push(k); set(i, m.length ? m : null, true); }
+        else set(i, k, true);
+        return;
+      }
+      if (b.hasAttribute("data-tf")) {
+        var tf = b.getAttribute("data-tf").split(":"), arr = Array.isArray(A[i]) ? A[i].slice() : [];
+        arr[+tf[0]] = tf[1] === "1";
+        for (var q = 0; q < (it.statements || []).length; q++) if (arr[q] === undefined) arr[q] = null;
+        set(i, arr, true);
+        return;
+      }
+      if (b.hasAttribute("data-mv")) {
+        var mv = b.getAttribute("data-mv").split(":"), cur = Array.isArray(A[i]) ? A[i].slice() : PERM[i].slice(), from = +mv[0], to = from + (+mv[1]);
+        var x = cur[from]; cur[from] = cur[to]; cur[to] = x;
+        set(i, cur, true);
+        return;
+      }
+      if (b.hasAttribute("data-keep")) { set(i, Array.isArray(A[i]) ? A[i] : PERM[i].slice(), true); return; }
+      if (b.hasAttribute("data-chip")) { var ch = +b.getAttribute("data-chip"), ac = Array.isArray(A[i]) ? A[i].slice() : [];
+        if (typeof ac[ch] === "number") { ac[ch] = null; A[i] = ac; SEL[i] = ch; save(); draw(); } else { SEL[i] = SEL[i] === ch ? null : ch; draw(); }
+        return; }
+      if (b.hasAttribute("data-bucket")) {
+        if (SEL[i] == null) return;
+        var bc = Array.isArray(A[i]) ? A[i].slice() : [];
+        for (var z = 0; z < flatCats(it).length; z++) if (bc[z] === undefined) bc[z] = null;
+        bc[SEL[i]] = +b.getAttribute("data-bucket"); SEL[i] = null;
+        set(i, bc, true);
+        return;
+      }
+      if (b.hasAttribute("data-spot")) { set(i, +b.getAttribute("data-spot"), true); return; }
+      if (b.hasAttribute("data-s")) { var ps = A[i] && A[i] !== -1 ? A[i] : { s: null, c: [] }; ps.s = b.getAttribute("data-s"); set(i, ps, true); return; }
+    });
+    root.addEventListener("input", function (e) {
+      var el = e.target, i = CUR, it = items[i];
+      if (!it || REVIEW) return;
+      if (el.hasAttribute("data-short") || el.hasAttribute("data-open")) { set(i, el.value === "" ? null : el.value, false); return; }
+      if (el.hasAttribute("data-gap")) {
+        var arr = Array.isArray(A[i]) ? A[i].slice() : [];
+        arr[+el.getAttribute("data-gap")] = el.value;
+        for (var q = 0; q < (it.blanks || []).length; q++) if (arr[q] == null) arr[q] = "";
+        set(i, arr, false); return;
+      }
+      if (el.hasAttribute("data-num")) { set(i, el.value === "" || isNaN(+el.value) ? null : { v: +el.value }, false); return; }
+      if (el.hasAttribute("data-rng")) {
+        var v = +el.value;
+        A[i] = { v: v }; if (!CF[i]) CF[i] = "s"; save();
+        var out = root.querySelector("[data-out]"); if (out) out.textContent = it.type === "angle" ? v + "°" : unitText(it, v);
+        var vis = root.querySelector(".dial, .axis");
+        if (vis) vis.outerHTML = it.type === "angle" ? dial(v, it) : axisSvg(it, v);
+        refreshNav(); return;
+      }
     });
     root.addEventListener("change", function (e) {
-      var c = e.target;
-      if (c.matches && c.matches("input[data-up]")) { if (c.files && c.files[0]) upload(+c.getAttribute("data-up"), c.files[0]); return; }
-      if (!c.matches || !c.matches("input[data-c]")) return;
-      var i = +c.getAttribute("data-i"), k = +c.getAttribute("data-c");
-      A[i] = A[i] || { s: null, c: [] };
-      A[i].c = A[i].c || [];
-      A[i].c[k] = c.checked ? 1 : 0;
-      save();
+      var el = e.target, i = CUR, it = items[i];
+      if (!it || REVIEW) return;
+      if (el.matches("input[data-up]")) { if (el.files && el.files[0]) upload(i, el.files[0]); return; }
+      if (el.hasAttribute("data-match")) {
+        var arr = Array.isArray(A[i]) ? A[i].slice() : [];
+        arr[+el.getAttribute("data-match")] = el.value === "" ? null : +el.value;
+        for (var q = 0; q < (it.pairs || []).length; q++) if (arr[q] === undefined) arr[q] = null;
+        set(i, arr, false); return;
+      }
+      if (el.hasAttribute("data-c")) {
+        var ps = A[i] && A[i] !== -1 ? A[i] : { s: null, c: [] };
+        ps.c = ps.c || []; ps.c[+el.getAttribute("data-c")] = el.checked ? 1 : 0;
+        A[i] = ps; save(); return;
+      }
     });
-    function selectCode() {
-      var r = document.createRange(); r.selectNodeContents(document.getElementById("tcode"));
-      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
-    }
+    /* The angle needle follows a finger or the mouse on the dial. */
+    root.addEventListener("pointerdown", function (e) {
+      var svg = e.target.closest && e.target.closest("[data-dial]");
+      if (!svg || REVIEW) return;
+      var it = items[CUR], full = +it.max === 360;
+      function at(ev) {
+        var rc = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+        var x = (ev.clientX - rc.left) * vb.width / rc.width - 170, y = (full ? 170 : 175) - (ev.clientY - rc.top) * vb.height / rc.height;
+        var d = Math.atan2(y, x) / RAD, v = full ? Math.round(((90 - d) % 360 + 360) % 360) : Math.round(Math.max(0, Math.min(180, 180 - d)));
+        if (!full && y < -20) return;
+        var r = root.querySelector("[data-rng]"); if (r) { r.value = v; r.dispatchEvent(new Event("input", { bubbles: true })); }
+      }
+      at(e);
+      function mv(ev) { var s2 = root.querySelector("[data-dial]"); if (s2) svg = s2; at(ev); }
+      function up() { window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", up); }
+      window.addEventListener("pointermove", mv); window.addEventListener("pointerup", up);
+      e.preventDefault();
+    });
     function proofBox(it, i, st) {
       if (!CAP.assets) return "";
       var h = '<div class="proof">';
-      if (st.ev) h += '<img src="/_blob/' + esc(st.ev) + '" alt="Votre photo de preuve">';
+      if (st.ev) h += '<img src="/_blob/' + esc(st.ev) + '" alt="Ta photo de preuve">';
       h += '<div class="proof-act"><label class="btn ghost">' + (st.ev ? "Changer la photo" : "Envoyer la photo") +
         '<input type="file" accept="image/jpeg,image/png,image/webp" data-up="' + i + '" hidden></label>';
       if (st.ev && CAP.images) h += '<button type="button" class="btn" data-rv="' + i + '"' + (BUSY[i] ? " disabled" : "") + ">" + (BUSY[i] ? "Vérification…" : st.rv && st.rv.ev === st.ev ? "Vérifier à nouveau" : "Faire vérifier") + "</button>";
@@ -585,19 +1181,19 @@
     function upload(i, file) {
       MSG[i] = "";
       CAP.assets.upload(file).then(function (res) {
-        A[i] = A[i] || { s: null, c: [] };
-        A[i].ev = res.id; delete A[i].rv;
+        var ps = A[i] && A[i] !== -1 ? A[i] : { s: null, c: [] };
+        ps.ev = res.id; delete ps.rv; A[i] = ps;
         BLOBS[i] = file;
         save(); draw();
       }, function (e) {
         var code = e && e.code;
         MSG[i] = code === "too_large" ? "Photo trop lourde (20 Mo au plus)." : code === "unsupported_type" ? "Format non pris en charge : JPEG, PNG ou WebP." :
-          code === "quota_or_state" ? "Le cours ne peut plus recevoir de fichiers." : "La photo n'a pas pu être envoyée. Réessayez, ou montrez-la à votre professeur dans le terminal.";
+          code === "quota_or_state" ? "Le cours ne peut plus recevoir de fichiers." : "La photo n'a pas pu être envoyée. Réessaie, ou montre-la à ton professeur dans le terminal.";
         draw();
       });
     }
     function checkProof(i) {
-      var it = T.items[i], a = A[i];
+      var it = items[i], a = A[i];
       if (!a || !a.ev || BUSY[i] || !CAP.sample) return;
       BUSY[i] = true; MSG[i] = ""; draw();
       var ev = a.ev, crit = it.criteria || [];
@@ -606,7 +1202,7 @@
         var prompt = "Tu vérifies une épreuve pratique d'un cours, d'après la photo jointe.\nTâche demandée : " + it.task + "\nCritères :\n" +
           crit.map(function (c, k) { return (k + 1) + ". " + c; }).join("\n") + "\nPreuve attendue : " + (it.evidence || "une photo") +
           "\n\nPour chaque critère, dis s'il est visiblement rempli sur la photo ; s'il ne peut pas être jugé sur la photo, il ne l'est pas. " +
-          "Réponds uniquement en JSON : {\"criteria\": [true ou false par critère, dans l'ordre], \"feedback\": \"deux phrases au plus, en français, en vouvoyant : ce qui est réussi, ce qui manque ou quoi photographier\"}";
+          "Réponds uniquement en JSON : {\"criteria\": [true ou false par critère, dans l'ordre], \"feedback\": \"deux phrases au plus, en français, en tutoyant : ce qui est réussi, ce qui manque ou quoi photographier\"}";
         return CAP.sample.json(prompt, { images: [img], cache: false });
       }).then(function (res) {
         var cs = res && Array.isArray(res.criteria) ? res.criteria : [];
@@ -617,8 +1213,8 @@
         }
       }, function (e) {
         var code = e && e.code;
-        MSG[i] = code === "not_granted" ? "Vérification refusée : montrez la photo à votre professeur dans le terminal." :
-          code === "rate_limited" ? "Trop de demandes d'un coup : réessayez dans un moment." : "La vérification n'a pas abouti. Réessayez, ou montrez la photo à votre professeur.";
+        MSG[i] = code === "not_granted" ? "Vérification refusée : montre la photo à ton professeur dans le terminal." :
+          code === "rate_limited" ? "Trop de demandes d'un coup : réessaie dans un moment." : "La vérification n'a pas abouti. Réessaie, ou montre la photo à ton professeur.";
       }).then(function () { BUSY[i] = false; draw(); });
     }
 
@@ -634,8 +1230,8 @@
         CAP.images = r[0] && r[0].images ? r[0].images : null;
         var d = r[1] && r[1].exists ? r[1].data() : null;
         if (d && Array.isArray(d.a) && String(d.at || "") > at) {
-          A = JSON.parse(JSON.stringify(d.a)); submitted = !!d.done; at = d.at || "";
-          try { localStorage.setItem(key, JSON.stringify({ a: A, done: submitted, at: at })); } catch (e) { /* storage unavailable */ }
+          A = JSON.parse(JSON.stringify(d.a)); CF = Array.isArray(d.c) ? d.c.slice() : []; submitted = !!d.done; at = d.at || "";
+          try { localStorage.setItem(key, JSON.stringify({ a: A, c: CF, done: submitted, at: at, cur: CUR })); } catch (e) { /* storage unavailable */ }
         } else if (ref && at && (!d || String(d.at || "") < at)) push();
         if (ref || CAP.assets) draw();
       });

@@ -1,175 +1,48 @@
 window.TEST = {
   "id": "1-placement-20261201",
   "title": "Où en es-tu sur « Le ciel à l'œil nu » ?",
-  "intro": "Huit minutes pour repérer ce que tu sais déjà du ciel : on n'enseignera que le reste. « Je ne sais pas » est une bonne réponse quand c'est vrai.",
+  "intro": "Une dizaine de minutes, une question par écran : on n'enseignera que ce que tu ne sais pas encore.",
   "items": [
-    {
-      "type": "choice",
-      "lesson": "1.1.1",
-      "question": "Tu observes le ciel depuis la France pendant trois heures. Les étoiles…",
-      "options": [
-        "restent fixes, c'est seulement la Terre qui bouge",
-        "tournent autour d'un point près de la Polaire",
-        "tournent autour du point juste au-dessus de toi",
-        "glissent lentement toutes ensemble de l'ouest vers l'est"
+    { "type": "short", "lesson": "1.1.1", "question": "Comment s'appelle le point du ciel juste au-dessus de ta tête ?",
+      "accept": ["zénith", "zenith"], "explain": "Le zénith, à 90° de n'importe quel point de l'horizon." },
+    { "type": "truefalse", "lesson": "1.1.1", "question": "Vrai ou faux ?",
+      "statements": [
+        { "text": "Au fil de la nuit, le ciel semble tourner d'est en ouest.", "answer": true },
+        { "text": "Une étoile se lève à l'ouest et se couche à l'est.", "answer": false },
+        { "text": "Le méridien va du nord au sud en passant par le zénith.", "answer": true }
       ],
-      "answer": 1,
-      "explain": "La Terre tourne : tout le ciel semble pivoter autour du pôle céleste, tout près de la Polaire. Les étoiles se lèvent à l'est et se couchent à l'ouest."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.1.1",
-      "question": "Une étoile atteint sa plus grande hauteur de la nuit au moment où elle croise…",
-      "options": [
-        "l'équateur céleste",
-        "l'horizon est",
-        "le méridien",
-        "l'horizon ouest"
-      ],
-      "answer": 2,
-      "explain": "Le méridien est la ligne nord-sud qui passe par le zénith. Une étoile y culmine : c'est là que les navigateurs mesurent sa hauteur."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.1.2",
-      "question": "Bras tendu, ton poing fermé couvre dans le ciel environ…",
-      "options": [
-        "2 degrés",
-        "10 degrés",
-        "30 degrés",
-        "45 degrés"
-      ],
-      "answer": 1,
-      "explain": "Bras tendu, le poing fait environ 10°, la main ouverte (pouce–auriculaire) environ 20 à 25°, le petit doigt environ 1°."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.1.2",
-      "question": "Bras tendu, tu empiles trois poings entre l'horizon et une étoile. Elle est à environ…",
-      "options": [
-        "30° de hauteur",
-        "3° de hauteur",
-        "60° de hauteur",
-        "90° de hauteur"
-      ],
-      "answer": 0,
-      "explain": "Trois poings de 10° chacun : environ 30°. Le zénith, lui, est à 90° de l'horizon, soit neuf poings."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.1",
-      "question": "Pour trouver la Polaire à partir de la Grande Ourse (la « casserole »), on prolonge…",
-      "options": [
-        "le manche de la casserole",
-        "la diagonale de la casserole",
-        "les deux étoiles côté manche",
-        "le bord opposé au manche"
-      ],
-      "answer": 3,
-      "explain": "Le bord de la casserole opposé au manche (Merak et Dubhe) pointe vers la Polaire, à environ cinq fois l'écart entre ces deux étoiles."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.1",
-      "question": "Ce qui rend la Polaire précieuse pour s'orienter, c'est qu'elle…",
-      "options": [
-        "est la plus brillante étoile",
-        "reste presque immobile au nord",
-        "se lève toujours plein est",
-        "scintille en rouge au nord"
-      ],
-      "answer": 1,
-      "explain": "La Polaire est assez discrète, mais elle est presque sur l'axe de rotation : elle ne bouge quasiment pas et marque le nord toute la nuit."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.2",
-      "question": "Depuis Lyon (environ 46° N), la Polaire se trouve à quelle hauteur au-dessus de l'horizon ?",
-      "options": [
-        "environ 90°",
-        "environ 23°",
-        "environ 46°",
-        "environ 0°"
-      ],
-      "answer": 2,
-      "explain": "La hauteur de la Polaire au-dessus de l'horizon nord est égale à ta latitude : environ 46° à Lyon."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.2",
-      "question": "Tu navigues de la France vers l'équateur. Nuit après nuit, la Polaire…",
-      "options": [
-        "monte vers le zénith",
-        "descend vers l'horizon nord",
-        "garde la même hauteur",
-        "se décale vers l'est"
-      ],
-      "answer": 1,
-      "explain": "Sa hauteur suit la latitude : elle descend en allant vers le sud, touche l'horizon à l'équateur et disparaît dans l'hémisphère sud."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.3",
-      "question": "Le Triangle d'été, haut dans le ciel les soirs d'été, est formé de…",
-      "options": [
-        "Bételgeuse, Rigel et Sirius",
-        "Arcturus, Spica et Régulus",
-        "Capella, Aldébaran et Procyon",
-        "Véga, Deneb et Altaïr"
-      ],
-      "answer": 3,
-      "explain": "Véga, Deneb et Altaïr. Les navigateurs hawaïens en font un repère, le « triangle du navigateur »."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.3",
-      "question": "Un soir de janvier, vers le sud, tu vois trois étoiles alignées et serrées. C'est…",
-      "options": [
-        "la ceinture de la constellation d'Orion",
-        "le manche de la Grande Ourse",
-        "un des côtés du Triangle d'été",
-        "un bras de la Croix australe"
-      ],
-      "answer": 0,
-      "explain": "La ceinture d'Orion, au centre de la constellation qui domine les soirées d'hiver, entre Bételgeuse (rouge) et Rigel (bleue)."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.4",
-      "question": "Pourquoi ne vois-tu jamais la Croix du Sud depuis la France ?",
-      "options": [
-        "elle n'apparaît qu'en plein été",
-        "la pollution lumineuse la masque",
-        "elle reste sous l'horizon sud",
-        "elle est trop peu brillante"
-      ],
-      "answer": 2,
-      "explain": "Elle est trop proche du pôle sud céleste : depuis nos latitudes, elle ne monte jamais au-dessus de l'horizon. Il faut descendre vers les tropiques pour la voir."
-    },
-    {
-      "type": "choice",
-      "lesson": "1.2.4",
-      "question": "En Aotearoa, la Croix du Sud est debout. Son grand axe (du haut vers le bas, prolongé) indique…",
-      "options": [
-        "le point ouest",
-        "le point sud",
-        "le point nord",
-        "le point est"
-      ],
-      "answer": 1,
-      "explain": "Gacrux (en haut) et Acrux (en bas) pointent vers le pôle sud céleste : quand la Croix est debout, cet axe donne le sud."
-    },
-    {
-      "type": "practice",
-      "lesson": "1.2.4",
-      "title": "Le ciel d'Auckland dans Stellarium",
+      "explain": "La Terre tourne : les étoiles se lèvent à l'est et se couchent à l'ouest ; le méridien relie le nord, le zénith et le sud." },
+    { "type": "range", "lesson": "1.1.2", "question": "Bras tendu, combien de degrés couvre ton poing fermé ?",
+      "min": 0, "max": 45, "step": 1, "answer": 10, "tol": 3, "unit": "°",
+      "explain": "Environ 10° ; la main ouverte (pouce–auriculaire) environ 20 à 25°, le petit doigt environ 1°." },
+    { "type": "number", "lesson": "1.1.2", "question": "Bras tendu, une étoile est à trois poings au-dessus de l'horizon. Sa hauteur ?",
+      "answer": 30, "tol": 5, "unit": "°", "explain": "Trois poings de 10° : environ 30°." },
+    { "type": "sky", "lesson": "1.2.1", "question": "Ce soir de janvier à Lyon, vers le nord : touche l'Étoile polaire.",
+      "view": { "lat": 45.75, "lon": 4.85, "time": "2027-01-15T22:00+01:00", "look": "N", "alt": 35, "fov": 110, "lines": ["UMa", "UMi", "Cas"], "clock": 6 },
+      "answer": "Polaris", "explain": "Le bord de la casserole opposé au manche pointe vers elle ; fais tourner le ciel : elle ne bouge presque pas." },
+    { "type": "order", "lesson": "1.2.1", "question": "Remets les étapes dans l'ordre pour trouver la Polaire.",
+      "items": ["Repère la casserole de la Grande Ourse", "Prends les deux étoiles du bord opposé au manche", "Prolonge leur alignement d'environ cinq fois leur écart", "Tu tombes sur une étoile seule, moyennement brillante"] },
+    { "type": "angle", "lesson": "1.2.2", "question": "Depuis Lyon (46° N), montre la hauteur de la Polaire au-dessus de l'horizon nord.",
+      "answer": 46, "tol": 4, "ref": "horizon", "explain": "Sa hauteur au-dessus de l'horizon nord égale ta latitude : environ 46° à Lyon." },
+    { "type": "choice", "lesson": "1.2.2", "question": "Tu navigues de la France vers l'équateur. Nuit après nuit, la Polaire…",
+      "options": ["monte vers le zénith", "descend vers l'horizon nord", "garde la même hauteur", "se décale vers l'est"], "answer": 1,
+      "explain": "Sa hauteur suit la latitude : elle descend vers le sud, touche l'horizon à l'équateur et disparaît au-delà." },
+    { "type": "match", "lesson": "1.2.3", "question": "Associe chaque étoile à sa constellation.",
+      "pairs": [["Bételgeuse", "Orion"], ["Véga", "la Lyre"], ["Dubhe", "la Grande Ourse"], ["Altaïr", "l'Aigle"]],
+      "explain": "Véga, Deneb et Altaïr forment le Triangle d'été ; Bételgeuse est l'épaule rouge d'Orion." },
+    { "type": "sky", "lesson": "1.2.3", "question": "Même soir, vers le sud : touche Bételgeuse.",
+      "view": { "lat": 45.75, "lon": 4.85, "time": "2027-01-15T22:00+01:00", "look": "S", "alt": 35, "fov": 110, "lines": ["Ori", "CMa", "Tau"] },
+      "answer": "Betelgeuse", "explain": "L'épaule rouge d'Orion, en haut à gauche de la constellation vue de France." },
+    { "type": "spot", "lesson": "1.2.4", "question": "Une affirmation sur la Croix du Sud est fausse. Laquelle ?",
+      "lines": ["On la voit depuis Auckland.", "Son grand axe prolongé indique le sud.", "On la voit l'hiver depuis Lyon.", "Elle est proche du pôle sud céleste."],
+      "answer": 2, "explain": "Depuis la France, elle reste toujours sous l'horizon sud." },
+    { "type": "sky", "lesson": "1.2.4", "question": "Depuis Auckland, touche l'horizon là où se trouve le sud.",
+      "view": { "lat": -36.85, "lon": 174.76, "time": "2027-05-15T21:00+12:00", "look": "S", "alt": 42, "fov": 150, "lines": ["Cru", "Cen"], "cardinals": false },
+      "pick": "direction", "answer": 180, "tol": 15,
+      "explain": "Gacrux et Acrux, l'axe de la Croix du Sud, pointent vers le pôle sud céleste, au-dessus du sud." },
+    { "type": "practice", "lesson": "1.2.4", "title": "Le ciel d'Auckland dans Stellarium",
       "task": "Dans Stellarium, règle ton lieu sur Auckland (Nouvelle-Zélande), choisis une nuit, et trouve la Croix du Sud. Fais une capture d'écran où on la voit avec l'horizon.",
-      "criteria": [
-        "Le lieu affiché en bas de l'écran est Auckland",
-        "La Croix du Sud est au-dessus de l'horizon",
-        "Son grand axe prolongé descend vers le point cardinal S"
-      ],
-      "evidence": "la capture d'écran Stellarium, avec le lieu et l'horizon visibles"
-    }
+      "criteria": ["Le lieu affiché en bas de l'écran est Auckland", "La Croix du Sud est au-dessus de l'horizon", "Son grand axe prolongé descend vers le point cardinal S"],
+      "evidence": "la capture d'écran Stellarium, avec le lieu et l'horizon visibles" }
   ]
 };

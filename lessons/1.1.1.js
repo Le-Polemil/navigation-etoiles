@@ -90,7 +90,7 @@ window.LESSON = {
     {
       "type": "keyfigure",
       "value": "15° / h",
-      "text": "Un tour complet en 24 heures : le ciel glisse de 360 ÷ 24 = 15° par heure, à peu près la largeur d'une main ouverte bras tendu."
+      "text": "Un tour complet en 24 heures : le ciel glisse de 360 ÷ 24 = 15° par heure, soit un poing et demi bras tendu (leçon 1.1.2)."
     },
     {
       "type": "compare",

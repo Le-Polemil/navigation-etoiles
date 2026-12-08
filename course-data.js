@@ -52,7 +52,7 @@ window.COURSE = {
             {
               "id": "1.1.2",
               "title": "Mesurer des degrés avec la main",
-              "status": "todo",
+              "status": "covered",
               "requires": [
                 "1.1.1"
               ]
@@ -495,5 +495,5 @@ window.COURSE = {
       "result": "0 acquise, 2 à revoir, 4 à apprendre"
     }
   ],
-  "current": "1.1.1"
+  "current": "1.1.2"
 };

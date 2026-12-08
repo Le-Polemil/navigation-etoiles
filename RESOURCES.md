@@ -15,6 +15,13 @@
 - [Stellarium (logiciel libre de planétarium)](https://stellarium.org)
   Pour voir le ciel du Pacifique sud depuis la France : régler la position (ex. Auckland, Hawaï), afficher les cultures célestes. Use for : toute pratique sur ciel austral. À vérifier en 1re leçon : présence des cultures « Māori » / « Hawaiian Starlines » dans la version installée.
 
+- [Sky measurements: degrees, arcminutes and arcseconds — EarthSky](https://earthsky.org/astronomy-essentials/sky-measurements-degrees-arc-minutes-arc-seconds/)
+  Le poing bras tendu ≈ 10°, le petit doigt ≈ 1°. Use for : mesurer à la main (leçon 1.1.2).
+- [NASA Night Sky Network](https://nightsky.jpl.nasa.gov/news/236)
+  Le petit doigt bras tendu ≈ 1°, la pleine Lune ≈ ½°. Use for : confirmer les valeurs de la main.
+- [Estimating Position — Polynesian Voyaging Society](https://archive.hokulea.com/ike/hookele/estimating_position.html)
+  Hauteur des étoiles à la main étalonnée, Polaire = latitude, paires au méridien (Croix du Sud), étoiles zénithales. Use for : unités 1.2 et 4.
+
 ## Wisdom (Communities)
 
 - [Polynesian Voyaging Society — Hōkūleʻa](https://worldwidevoyage.hokulea.com/tag/star-compass/)
@@ -27,4 +34,4 @@
 - Pas de table des matières complète de *We, the Navigators* (PDF trop lourd pour l'outil) : à relever si besoin.
 - Te Ara « Canoe navigation » (référence encyclopédique NZ) inaccessible à la recherche automatique.
 - Aucune source trouvée qui adapte la boussole stellaire au ciel de France : l'adaptation (latitude ~46° N) sera faite par le cours et vérifiée sur Stellarium.
-- Règle « hauteur de la Polaire = latitude » et méthode de la main pour mesurer les degrés : à sourcer (AFA ou manuel d'astronomie) au moment de la leçon.
+- Main ouverte écartée (≈ 20–25° ?) : aucune source lue ne le confirme, ne pas l'enseigner tant que ce n'est pas sourcé.
